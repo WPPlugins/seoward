@@ -1,0 +1,5169 @@
+# Copyright (C) 2026 OmnisWP
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: SEOWard 1.0.5\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/seoward\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-14T00:22:39+01:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: seoward\n"
+
+#. Plugin Name of the plugin
+#: seoward.php
+#: admin/class-seoward-admin.php:71
+#: admin/class-seoward-admin.php:72
+#: admin/views/_helpers.php:36
+#: admin/views/_helpers.php:40
+#: admin/assets/editor.js:781
+msgid "SEOWard"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: seoward.php
+msgid "https://seoward.omniswp.com"
+msgstr ""
+
+#. Description of the plugin
+#: seoward.php
+msgid "Lean SEO with no Pro version: titles, schema, sitemaps, redirects, a page inspector and safe AI agent access."
+msgstr ""
+
+#. Author of the plugin
+#: seoward.php
+msgid "OmnisWP"
+msgstr ""
+
+#. Author URI of the plugin
+#: seoward.php
+msgid "https://omniswp.com"
+msgstr ""
+
+#: admin/class-seoward-admin.php:79
+#: admin/views/templates.php:54
+#: admin/views/templates.php:61
+#: admin/views/_helpers.php:17
+msgid "Titles and meta"
+msgstr ""
+
+#: admin/class-seoward-admin.php:80
+#: admin/views/checks.php:37
+#: admin/views/checks.php:43
+#: admin/views/_helpers.php:18
+msgid "Site checks"
+msgstr ""
+
+#. translators: %s: page titles.
+#: admin/class-seoward-admin.php:81
+#: admin/views/bulk.php:85
+#: admin/views/bulk.php:104
+#: admin/views/_helpers.php:19
+#: includes/class-seoward-site-checks.php:97
+#: includes/class-seoward-site-checks.php:103
+msgid "Bulk editor"
+msgstr ""
+
+#: admin/class-seoward-admin.php:82
+#: admin/views/alt.php:30
+#: admin/views/alt.php:50
+msgid "Image alt text"
+msgstr ""
+
+#. translators: %s: number of images.
+#: admin/class-seoward-admin.php:82
+#: admin/views/_helpers.php:20
+#: includes/class-seoward-site-checks.php:116
+msgid "Image alt"
+msgstr ""
+
+#: admin/class-seoward-admin.php:83
+#: admin/views/redirects.php:75
+#: admin/views/redirects.php:92
+#: admin/views/redirects.php:136
+#: admin/views/redirects.php:138
+#: admin/views/_helpers.php:21
+msgid "Redirects"
+msgstr ""
+
+#: admin/class-seoward-admin.php:84
+#: admin/views/import.php:37
+#: admin/views/schema.php:53
+#: admin/views/schema.php:66
+#: admin/views/_helpers.php:22
+#: includes/class-seoward-site-checks.php:127
+#: includes/class-seoward-site-checks.php:130
+#: admin/assets/editor.js:288
+#: admin/assets/editor.js:683
+msgid "Schema"
+msgstr ""
+
+#: admin/class-seoward-admin.php:85
+#: admin/views/sitemaps.php:56
+#: admin/views/sitemaps.php:63
+#: admin/views/_helpers.php:23
+#: includes/class-seoward-blueprint.php:192
+msgid "Sitemaps"
+msgstr ""
+
+#: admin/class-seoward-admin.php:86
+#: admin/views/agents.php:67
+#: admin/views/agents.php:73
+#: admin/views/_helpers.php:24
+msgid "AI agents"
+msgstr ""
+
+#: admin/class-seoward-admin.php:87
+#: admin/views/agents.php:265
+#: admin/views/llms.php:35
+#: admin/views/llms.php:42
+#: admin/views/_helpers.php:25
+msgid "llms.txt"
+msgstr ""
+
+#: admin/class-seoward-admin.php:88
+#: admin/views/import.php:107
+#: admin/views/import.php:118
+msgid "Import from another SEO plugin"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: admin/class-seoward-admin.php:88
+#: admin/views/redirects.php:350
+#: admin/views/_helpers.php:26
+#: includes/class-seoward-site-checks.php:55
+msgid "Import"
+msgstr ""
+
+#: admin/class-seoward-admin.php:89
+#: admin/views/settings.php:16
+msgid "SEOWard Settings"
+msgstr ""
+
+#: admin/class-seoward-admin.php:89
+#: admin/class-seoward-admin.php:95
+#: admin/views/settings.php:27
+#: admin/views/_helpers.php:27
+#: includes/class-seoward-site-checks.php:61
+#: includes/class-seoward-site-checks.php:119
+msgid "Settings"
+msgstr ""
+
+#: admin/class-seoward-admin.php:189
+#: admin/class-seoward-admin.php:243
+#: admin/class-seoward-admin.php:347
+#: admin/class-seoward-admin.php:440
+#: admin/class-seoward-admin.php:461
+#: admin/class-seoward-admin.php:476
+#: admin/class-seoward-admin.php:516
+#: admin/class-seoward-admin.php:591
+#: admin/class-seoward-admin.php:723
+#: admin/class-seoward-admin.php:785
+#: admin/class-seoward-admin.php:825
+#: admin/class-seoward-launch-check.php:84
+#: includes/class-seoward-agents.php:291
+#: includes/class-seoward-agents.php:312
+msgid "You do not have permission to do that."
+msgstr ""
+
+#: admin/class-seoward-admin.php:499
+msgid "This site already matches the blueprint. Nothing changed."
+msgstr ""
+
+#. translators: %s: list of settings.
+#: admin/class-seoward-admin.php:502
+#, php-format
+msgid "Check only, nothing saved. Applying it would change: %s."
+msgstr ""
+
+#. translators: %s: list of settings.
+#: admin/class-seoward-admin.php:505
+#, php-format
+msgid "Blueprint applied. Changed: %s."
+msgstr ""
+
+#: admin/class-seoward-admin.php:523
+msgid "New sites in the network now start with SEOWard's own defaults."
+msgstr ""
+
+#: admin/class-seoward-admin.php:523
+msgid "New sites in the network will start with this site's blueprint."
+msgstr ""
+
+#: admin/class-seoward-admin.php:637
+msgid "Redirect saved."
+msgstr ""
+
+#. translators: %d: number of rows deleted.
+#: admin/class-seoward-admin.php:651
+#, php-format
+msgid "%d deleted."
+msgid_plural "%d deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/class-seoward-admin.php:677
+#: admin/views/_helpers.php:107
+msgid "Settings saved."
+msgstr ""
+
+#: admin/class-seoward-admin.php:690
+msgid "Choose a plugin to import from."
+msgstr ""
+
+#. translators: 1: number added, 2: number replaced, 3: number kept, 4: number skipped, 5: plugin name.
+#: admin/class-seoward-admin.php:700
+#, php-format
+msgid "From %5$s: %1$d added, %2$d replaced, %3$d already in SEOWard and kept, %4$d skipped."
+msgstr ""
+
+#: admin/class-seoward-admin.php:713
+msgid "The 404 log is empty."
+msgstr ""
+
+#: admin/class-seoward-admin.php:887
+msgid "Copied."
+msgstr ""
+
+#: admin/class-seoward-admin.php:888
+msgid "Fetching the page as a visitor gets it..."
+msgstr ""
+
+#: admin/class-seoward-admin.php:889
+msgid "The page could not be inspected."
+msgstr ""
+
+#. translators: 1: address, 2: number of findings.
+#: admin/class-seoward-admin.php:891
+#, php-format
+msgid "%1$s: %2$d things found."
+msgstr ""
+
+#. translators: %s: address.
+#: admin/class-seoward-admin.php:893
+#, php-format
+msgid "%s: nothing to fix was found."
+msgstr ""
+
+#: admin/class-seoward-admin.php:894
+#: admin/views/checks.php:73
+msgid "Needs fixing"
+msgstr ""
+
+#: admin/class-seoward-admin.php:895
+#: admin/views/checks.php:74
+msgid "Worth a look"
+msgstr ""
+
+#: admin/class-seoward-admin.php:896
+msgid "Nothing to fix was found on this page."
+msgstr ""
+
+#: admin/class-seoward-admin.php:897
+msgid "What search engines receive"
+msgstr ""
+
+#: admin/class-seoward-admin.php:898
+msgid "Status"
+msgstr ""
+
+#. translators: %d: number of redirects.
+#: admin/class-seoward-admin.php:900
+#, php-format
+msgid "(after %d redirects)"
+msgstr ""
+
+#: admin/class-seoward-admin.php:901
+#: admin/class-seoward-editor.php:400
+#: admin/views/import.php:24
+#: admin/views/templates.php:145
+#: admin/assets/editor.js:195
+#: admin/assets/editor.js:275
+msgid "Title"
+msgstr ""
+
+#. translators: 1: field name, 2: page name.
+#: admin/class-seoward-admin.php:902
+#: admin/class-seoward-editor.php:405
+#: admin/views/bulk.php:197
+#: admin/views/bulk.php:271
+#: admin/views/import.php:25
+#: admin/views/templates.php:150
+#: admin/assets/editor.js:207
+#: admin/assets/editor.js:276
+msgid "Description"
+msgstr ""
+
+#: admin/class-seoward-admin.php:903
+msgid "Canonical"
+msgstr ""
+
+#: admin/class-seoward-admin.php:904
+msgid "Robots rules"
+msgstr ""
+
+#: admin/class-seoward-admin.php:905
+msgid "Main heading (H1)"
+msgstr ""
+
+#: admin/class-seoward-admin.php:906
+msgid "Images"
+msgstr ""
+
+#. translators: 1: images, 2: images without alt text.
+#: admin/class-seoward-admin.php:908
+#, php-format
+msgid "%1$d, %2$d without alt text"
+msgstr ""
+
+#: admin/class-seoward-admin.php:909
+#: admin/views/schema.php:123
+msgid "Structured data"
+msgstr ""
+
+#: admin/class-seoward-admin.php:910
+msgid "does not parse"
+msgstr ""
+
+#: admin/class-seoward-admin.php:911
+#: admin/views/schema.php:297
+msgid "Language"
+msgstr ""
+
+#: admin/class-seoward-admin.php:912
+msgid "Links"
+msgstr ""
+
+#. translators: 1: links within the site, 2: links to other sites.
+#: admin/class-seoward-admin.php:914
+#, php-format
+msgid "%1$d on this site, %2$d to other sites"
+msgstr ""
+
+#: admin/class-seoward-admin.php:915
+msgid "Answered in"
+msgstr ""
+
+#: admin/class-seoward-admin.php:916
+msgid "none"
+msgstr ""
+
+#. translators: 1: pages checked, 2: pages in all.
+#: admin/class-seoward-admin.php:918
+#, php-format
+msgid "%1$d of %2$d pages checked..."
+msgstr ""
+
+#: admin/class-seoward-admin.php:919
+msgid "Every page checked. Reloading the list..."
+msgstr ""
+
+#: admin/class-seoward-admin.php:920
+msgid "Stopped. What was checked so far is kept."
+msgstr ""
+
+#: admin/class-seoward-admin.php:941
+msgid "How this screen works"
+msgstr ""
+
+#: admin/class-seoward-columns.php:42
+msgid "SEO"
+msgstr ""
+
+#: admin/class-seoward-columns.php:91
+#: admin/views/bulk.php:27
+#: admin/views/bulk.php:68
+#: admin/views/bulk.php:145
+msgid "No description"
+msgstr ""
+
+#: admin/class-seoward-columns.php:92
+msgid "Long title"
+msgstr ""
+
+#: admin/class-seoward-columns.php:93
+msgid "Long description"
+msgstr ""
+
+#: admin/class-seoward-columns.php:94
+#: admin/views/bulk.php:150
+msgid "Lorem ipsum"
+msgstr ""
+
+#: admin/class-seoward-columns.php:95
+msgid "Not in search results"
+msgstr ""
+
+#: admin/class-seoward-columns.php:136
+msgid "SEO title"
+msgstr ""
+
+#: admin/class-seoward-columns.php:141
+msgid "SEO description"
+msgstr ""
+
+#: admin/class-seoward-columns.php:222
+msgid "The SEO column shows what each item shows in search results: its search title, its description and flags (no description, long title, long description, not in search results)."
+msgstr ""
+
+#: admin/class-seoward-columns.php:223
+msgid "Quick Edit on a row has \"SEO title\" and \"SEO description\" fields holding the item's own values; empty uses the template. They are saved by Quick Edit's Update button."
+msgstr ""
+
+#: admin/class-seoward-columns.php:224
+msgid "SEOWard > Bulk editor edits many at once and also finds titles and descriptions used on more than one page."
+msgstr ""
+
+#: admin/class-seoward-editor.php:99
+#: admin/class-seoward-editor.php:275
+#: admin/assets/editor.js:673
+msgid "Search appearance"
+msgstr ""
+
+#: admin/class-seoward-editor.php:146
+msgid "Schema: what is this page?"
+msgstr ""
+
+#. translators: %s: schema type, such as Blog post.
+#: admin/class-seoward-editor.php:149
+#, php-format
+msgid "Default (%s)"
+msgstr ""
+
+#: admin/class-seoward-editor.php:151
+#: admin/assets/editor.js:455
+msgid "Page:"
+msgstr ""
+
+#: admin/class-seoward-editor.php:151
+#: admin/assets/editor.js:455
+msgid "About:"
+msgstr ""
+
+#: admin/class-seoward-editor.php:154
+msgid "The fields below are for the type in use; save to see the fields of a newly chosen type."
+msgstr ""
+
+#. translators: %d: question number.
+#: admin/class-seoward-editor.php:174
+#: admin/assets/editor.js:391
+#, php-format,js-format
+msgid "Question %d"
+msgstr ""
+
+#. translators: %d: question number.
+#: admin/class-seoward-editor.php:177
+#: admin/assets/editor.js:397
+#, php-format,js-format
+msgid "Answer %d"
+msgstr ""
+
+#: admin/class-seoward-editor.php:213
+#: admin/assets/editor.js:485
+msgid "Custom JSON-LD (advanced)"
+msgstr ""
+
+#: admin/class-seoward-editor.php:215
+msgid "Extra structured data for this page. Saved only when it is valid JSON. A node with the @id of one SEOWard prints adds to that node. Text can use {seo_title}, {seo_description}, {url} and {featured_image}."
+msgstr ""
+
+#: admin/class-seoward-editor.php:324
+msgid "These fields are in the \"Search appearance\" box below the content and are saved with the post by its Update or Publish button."
+msgstr ""
+
+#: admin/class-seoward-editor.php:325
+msgid "These fields are in the \"Search appearance\" row of this form and are saved by the Update button at the bottom of the screen."
+msgstr ""
+
+#: admin/class-seoward-editor.php:326
+msgid "The fields are in two places that edit the same values: the SEOWard button (magnifier icon) in the editor toolbar at the top right, which opens a SEOWard sidebar with every field and an \"Open larger view\" button for a dialog with Search result, Advanced, Social and Schema tabs; and the \"Search appearance\" panel of the Settings sidebar on the Page or Post tab. Nofollow and Canonical URL are under Advanced. Changes are saved with the post by its Save or Update button, not by closing the dialog. A script can also set them with wp.data.dispatch( \"core/editor\" ).editPost( { meta: { _seoward_title: \"...\" } } ) before saving."
+msgstr ""
+
+#: admin/class-seoward-editor.php:330
+msgid "Search appearance sets the title, description and search engine settings for this one item. An empty field uses the template from SEOWard > Titles and meta, shown as the field placeholder."
+msgstr ""
+
+#: admin/class-seoward-editor.php:332
+msgid "Title and Description accept the same tokens as the templates, such as {title} {sep} {site}. Search results usually show about 60 characters of a title and about 150 of a description."
+msgstr ""
+
+#: admin/class-seoward-editor.php:333
+msgid "Search engines: \"Default\" follows the template. \"Keep out of search results (noindex)\" hides only this item. Only choose it when the site owner has asked for that."
+msgstr ""
+
+#: admin/class-seoward-editor.php:334
+msgid "Canonical URL: leave it empty unless this content is a copy of another page, in which case enter that page's full address."
+msgstr ""
+
+#: admin/class-seoward-editor.php:335
+msgid "Breadcrumb title: a shorter name for this item in breadcrumb trails; empty uses the title. Main category (posts with several categories): which one breadcrumbs and category-based addresses use; changing it can change the post's address, so only when the site owner asked. Extra robots rules: noarchive, noimageindex, notranslate, max-snippet:N, max-video-preview:N, max-image-preview:none|standard|large, comma-separated; leave empty unless the site owner asked."
+msgstr ""
+
+#: admin/class-seoward-editor.php:336
+msgid "Focus keyword: the phrase the page should be found for. It is never printed; SEOWard lists where it appears (title, description, headings, address, opening text). Use it to guide wording, never to stuff the phrase in."
+msgstr ""
+
+#: admin/class-seoward-editor.php:338
+msgid "Sharing (Facebook, LinkedIn, X, chat apps) is on the Social tab of the SEOWard dialog: share title, share description and share image. Empty fields share the search title, the search description and the featured image."
+msgstr ""
+
+#: admin/class-seoward-editor.php:339
+msgid "Sharing on social networks: share title, share description and share image URL (a JPEG or PNG address from the Media Library, ideally 1200 by 630). Empty fields share the search title, the search description and the featured image."
+msgstr ""
+
+#: admin/class-seoward-editor.php:342
+msgid "Schema (structured data) is at the bottom of the Search appearance row: this listing page is a CollectionPage unless another page type is chosen (an FAQ page, for example), and custom JSON-LD can be added. Saved by Update."
+msgstr ""
+
+#: admin/class-seoward-editor.php:345
+msgid "Schema (structured data) is on the Schema tab of the SEOWard dialog, or via \"Edit schema\" in either sidebar: pick what the page is (FAQ page, Product, Service, Event...) and fill its fields; the right column shows exactly what the page prints. Saved with the page."
+msgstr ""
+
+#: admin/class-seoward-editor.php:346
+msgid "Schema (structured data) is at the bottom of this box: pick what the page is, save, then fill the fields of that type. Saved with the page."
+msgstr ""
+
+#: admin/class-seoward-editor.php:347
+msgid "Only put facts in schema that the page itself shows: prices, dates, questions and answers must match the visible content."
+msgstr ""
+
+#: admin/class-seoward-editor.php:402
+msgid "Leave empty to use the template. Tokens such as {site} work here too."
+msgstr ""
+
+#: admin/class-seoward-editor.php:407
+msgid "About 150 characters. Search engines may show it under the title."
+msgstr ""
+
+#: admin/class-seoward-editor.php:410
+#: admin/assets/editor.js:219
+#: admin/assets/editor.js:277
+msgid "Search engines"
+msgstr ""
+
+#: admin/class-seoward-editor.php:413
+#: admin/assets/editor.js:226
+msgid "Default (keep out of search results)"
+msgstr ""
+
+#: admin/class-seoward-editor.php:413
+#: admin/assets/editor.js:227
+msgid "Default (show in search results)"
+msgstr ""
+
+#: admin/class-seoward-editor.php:415
+#: includes/class-seoward-import.php:1132
+#: admin/assets/editor.js:229
+msgid "Show in search results"
+msgstr ""
+
+#: admin/class-seoward-editor.php:416
+msgid "Keep out of search results (noindex)"
+msgstr ""
+
+#: admin/class-seoward-editor.php:420
+msgid "Ask search engines not to follow links on this page (nofollow)"
+msgstr ""
+
+#: admin/class-seoward-editor.php:424
+#: admin/assets/editor.js:327
+msgid "No text snippet in search results or AI answers (nosnippet)"
+msgstr ""
+
+#: admin/class-seoward-editor.php:428
+#: admin/views/bulk.php:198
+#: admin/views/import.php:33
+#: admin/assets/editor.js:246
+#: admin/assets/editor.js:284
+msgid "Focus keyword"
+msgstr ""
+
+#: admin/class-seoward-editor.php:430
+msgid "Optional: the phrase this page should be found for. Never printed; checked when you save."
+msgstr ""
+
+#: admin/class-seoward-editor.php:433
+#: admin/assets/editor.js:255
+msgid "Focus keyword checks"
+msgstr ""
+
+#: admin/class-seoward-editor.php:437
+#: admin/assets/editor.js:260
+msgid "Passed:"
+msgstr ""
+
+#: admin/class-seoward-editor.php:437
+#: admin/assets/editor.js:260
+msgid "Missing:"
+msgstr ""
+
+#: admin/class-seoward-editor.php:444
+#: admin/views/import.php:29
+#: admin/assets/editor.js:280
+#: admin/assets/editor.js:335
+msgid "Canonical URL"
+msgstr ""
+
+#: admin/class-seoward-editor.php:446
+msgid "Only when this content is a copy of another page. Leave empty otherwise."
+msgstr ""
+
+#: admin/class-seoward-editor.php:449
+#: admin/views/import.php:35
+#: admin/assets/editor.js:286
+#: admin/assets/editor.js:344
+msgid "Breadcrumb title"
+msgstr ""
+
+#: admin/class-seoward-editor.php:451
+msgid "A shorter name for breadcrumb trails. Empty uses the title."
+msgstr ""
+
+#: admin/class-seoward-editor.php:455
+#: admin/views/import.php:36
+#: admin/assets/editor.js:287
+#: admin/assets/editor.js:353
+msgid "Main category"
+msgstr ""
+
+#: admin/class-seoward-editor.php:457
+#: admin/assets/editor.js:356
+msgid "Let WordPress choose"
+msgstr ""
+
+#: admin/class-seoward-editor.php:462
+msgid "Used in breadcrumbs and, where the category is part of the address, in the address."
+msgstr ""
+
+#: admin/class-seoward-editor.php:468
+#: admin/views/import.php:34
+#: admin/assets/editor.js:285
+#: admin/assets/editor.js:363
+msgid "Extra robots rules"
+msgstr ""
+
+#: admin/class-seoward-editor.php:470
+msgid "Rarely needed. Google ignores noarchive, and Bing stops reading it for AI in March 2027. Comma-separated: noarchive, noimageindex, notranslate, max-snippet:50, max-video-preview:10, max-image-preview:standard."
+msgstr ""
+
+#: admin/class-seoward-editor.php:472
+msgid "Sharing on social networks"
+msgstr ""
+
+#: admin/class-seoward-editor.php:474
+#: admin/views/import.php:30
+#: admin/assets/editor.js:281
+#: admin/assets/editor.js:569
+msgid "Share title"
+msgstr ""
+
+#: admin/class-seoward-editor.php:475
+msgid "Same as the search title"
+msgstr ""
+
+#: admin/class-seoward-editor.php:478
+#: admin/views/import.php:31
+#: admin/assets/editor.js:282
+#: admin/assets/editor.js:578
+msgid "Share description"
+msgstr ""
+
+#: admin/class-seoward-editor.php:479
+msgid "Same as the search description"
+msgstr ""
+
+#: admin/class-seoward-editor.php:482
+msgid "Share image URL"
+msgstr ""
+
+#: admin/class-seoward-editor.php:484
+msgid "Shown when the page is shared on Facebook, LinkedIn, X or in chat apps. A JPEG or PNG, ideally 1200 by 630 pixels; copy its address from the Media Library. Leave empty to use the featured image."
+msgstr ""
+
+#: admin/class-seoward-editor.php:527
+msgid "Author details for search engines (SEOWard)"
+msgstr ""
+
+#: admin/class-seoward-editor.php:528
+msgid "Used in the structured data of your author page and your articles, with the biography and website above. Leave empty to leave them out."
+msgstr ""
+
+#: admin/class-seoward-editor.php:531
+#: includes/class-seoward-schema-types.php:192
+msgid "Job title"
+msgstr ""
+
+#: admin/class-seoward-editor.php:535
+#: admin/views/schema.php:310
+#: includes/class-seoward-schema-types.php:193
+msgid "Profiles elsewhere"
+msgstr ""
+
+#: admin/class-seoward-editor.php:538
+msgid "One full address per line, such as your LinkedIn or professional body listing."
+msgstr ""
+
+#: admin/class-seoward-launch-check.php:65
+msgid "Search engines are being asked not to index this site."
+msgstr ""
+
+#. translators: %s: site address.
+#: admin/class-seoward-launch-check.php:69
+#, php-format
+msgid "%s looks like a live site, but \"Discourage search engines from indexing this site\" is ticked, so it will not appear in Google."
+msgstr ""
+
+#: admin/class-seoward-launch-check.php:75
+msgid "Open Reading settings"
+msgstr ""
+
+#: admin/class-seoward-launch-check.php:76
+msgid "This is not a live site"
+msgstr ""
+
+#: admin/views/agents.php:30
+#: admin/views/agents.php:37
+msgid "your application password"
+msgstr ""
+
+#: admin/views/agents.php:41
+msgid "Read and change"
+msgstr ""
+
+#: admin/views/agents.php:41
+msgid "Agents may use every ability ticked below, with the permissions of the person they work for."
+msgstr ""
+
+#: admin/views/agents.php:42
+msgid "Read only"
+msgstr ""
+
+#: admin/views/agents.php:42
+msgid "Agents can look but change nothing: only the abilities that read are offered."
+msgstr ""
+
+#: admin/views/agents.php:43
+#: admin/views/llms.php:20
+#: admin/views/sitemaps.php:23
+msgid "Off"
+msgstr ""
+
+#: admin/views/agents.php:43
+msgid "No SEOWard abilities are offered to any agent."
+msgstr ""
+
+#: admin/views/agents.php:49
+msgid "This screen shows whether AI agents can reach SEOWard through the WordPress Abilities API and an MCP adapter, how to connect one, which abilities they may use, and the changes agents made."
+msgstr ""
+
+#: admin/views/agents.php:50
+msgid "Connecting needs the MCP Adapter plugin and an application password made by the person the agent works for. Never create application passwords, users or connections unless the site owner asked for exactly that."
+msgstr ""
+
+#: admin/views/agents.php:51
+msgid "The access setting and the ability ticks are the site owner's decision. Do not change them on the owner's behalf; agents cannot change them through abilities either."
+msgstr ""
+
+#: admin/views/agents.php:52
+msgid "\"Recent agent changes\" lists every change made through an ability: when, by whom, with which application password, and what was named. Page changes can be put back from each page's history."
+msgstr ""
+
+#: admin/views/agents.php:74
+msgid "Let an AI assistant such as Claude or Cursor read and fix your SEO through WordPress's own Abilities API. It works with the permissions of the person who connects it, every change is logged, and page changes can be put back."
+msgstr ""
+
+#: admin/views/agents.php:80
+msgid "On this site"
+msgstr ""
+
+#: admin/views/agents.php:81
+msgid "What an agent needs, and whether it is here."
+msgstr ""
+
+#: admin/views/agents.php:86
+msgid "Abilities API"
+msgstr ""
+
+#: admin/views/agents.php:87
+msgid "Built into this version of WordPress."
+msgstr ""
+
+#: admin/views/agents.php:87
+msgid "Needs WordPress 6.9 or later. Update WordPress to use AI agents."
+msgstr ""
+
+#: admin/views/agents.php:90
+msgid "SEOWard abilities"
+msgstr ""
+
+#. translators: 1: abilities offered, 2: all abilities, 3: abilities that only read.
+#: admin/views/agents.php:94
+#, php-format
+msgid "%1$d of %2$d offered to agents; %3$d of those only read."
+msgstr ""
+
+#: admin/views/agents.php:99
+msgid "MCP adapter"
+msgstr ""
+
+#: admin/views/agents.php:102
+msgid "Serving abilities at"
+msgstr ""
+
+#: admin/views/agents.php:104
+msgid "Not found. AI apps talk to WordPress through the free MCP Adapter plugin from the WordPress project."
+msgstr ""
+
+#: admin/views/agents.php:106
+msgid "Find the MCP Adapter plugin"
+msgstr ""
+
+#: admin/views/agents.php:112
+msgid "Application passwords"
+msgstr ""
+
+#: admin/views/agents.php:115
+msgid "Available. An agent signs in with one, made on the profile of the person it works for."
+msgstr ""
+
+#: admin/views/agents.php:116
+msgid "Your application passwords"
+msgstr ""
+
+#: admin/views/agents.php:118
+msgid "Not available. WordPress only offers them on sites served over HTTPS (or local sites), and a security plugin may have turned them off."
+msgstr ""
+
+#: admin/views/agents.php:128
+msgid "Connect an agent"
+msgstr ""
+
+#: admin/views/agents.php:129
+msgid "The agent can do what the person who made the application password can do, and nothing more. For an agent that should never change settings, make it a user with the Editor role, or choose \"Read only\" below."
+msgstr ""
+
+#: admin/views/agents.php:133
+msgid "Install and activate the MCP Adapter plugin."
+msgstr ""
+
+#: admin/views/agents.php:134
+msgid "Make an application password on your profile, named after the app (for example \"Claude\"), and keep it at hand: WordPress shows it once."
+msgstr ""
+
+#: admin/views/agents.php:135
+msgid "Add one of these to the AI app, with the application password in place of the placeholder, then restart the app."
+msgstr ""
+
+#: admin/views/agents.php:138
+msgid "Claude Desktop, Cursor, VS Code and other apps with an MCP settings file"
+msgstr ""
+
+#: admin/views/agents.php:141
+#: admin/views/agents.php:148
+#: admin/views/agents.php:153
+msgid "Copy"
+msgstr ""
+
+#: admin/views/agents.php:142
+msgid "Needs Node.js on the computer running the app. Claude Desktop: Settings, Developer, Edit Config. Cursor: the mcp.json file."
+msgstr ""
+
+#: admin/views/agents.php:146
+msgid "Claude Code (connects directly, no Node.js needed)"
+msgstr ""
+
+#: admin/views/agents.php:151
+msgid "On the server itself, with WP-CLI (for developers)"
+msgstr ""
+
+#: admin/views/agents.php:155
+msgid "ChatGPT and the Claude website add connectors through an account sign-in that the MCP Adapter does not offer yet, so they cannot connect this way today."
+msgstr ""
+
+#: admin/views/agents.php:165
+msgid "What agents may do"
+msgstr ""
+
+#: admin/views/agents.php:166
+msgid "Abilities that are off are not offered at all, so no agent or MCP app can see or use them. Agents can never change this setting. It covers SEOWard's abilities only: an application password still allows whatever its user may do elsewhere in WordPress, so give an agent its own user with the role it needs."
+msgstr ""
+
+#: admin/views/agents.php:170
+msgid "Access"
+msgstr ""
+
+#: admin/views/agents.php:179
+msgid "Abilities"
+msgstr ""
+
+#: admin/views/agents.php:186
+msgid "reads"
+msgstr ""
+
+#: admin/views/agents.php:186
+msgid "changes the site"
+msgstr ""
+
+#: admin/views/agents.php:194
+#: admin/views/alt.php:79
+#: admin/views/alt.php:252
+#: admin/views/bulk.php:361
+#: admin/views/llms.php:60
+#: admin/views/llms.php:172
+#: admin/views/schema.php:88
+#: admin/views/schema.php:319
+#: admin/views/settings.php:51
+#: admin/views/settings.php:357
+#: admin/views/sitemaps.php:91
+#: admin/views/sitemaps.php:244
+#: admin/views/templates.php:81
+#: admin/views/templates.php:195
+msgid "Save changes"
+msgstr ""
+
+#: admin/views/agents.php:200
+msgid "Recent agent changes"
+msgstr ""
+
+#: admin/views/agents.php:201
+msgid "Every change made through an ability, newest first (the last 100). To put a page back, open it and use its history under Advanced."
+msgstr ""
+
+#: admin/views/agents.php:205
+msgid "No agent has changed anything yet."
+msgstr ""
+
+#: admin/views/agents.php:210
+msgid "When"
+msgstr ""
+
+#: admin/views/agents.php:211
+msgid "Who"
+msgstr ""
+
+#: admin/views/agents.php:212
+msgid "Ability"
+msgstr ""
+
+#: admin/views/agents.php:213
+msgid "What"
+msgstr ""
+
+#: admin/views/agents.php:221
+msgid "Unknown"
+msgstr ""
+
+#. translators: %s: application password name.
+#: admin/views/agents.php:226
+#, php-format
+msgid "through \"%s\""
+msgstr ""
+
+#: admin/views/agents.php:235
+msgid "Dry run, nothing changed"
+msgstr ""
+
+#. translators: %s: error message.
+#: admin/views/agents.php:241
+#, php-format
+msgid "Refused: %s"
+msgstr ""
+
+#: admin/views/agents.php:253
+msgid "Clear this list"
+msgstr ""
+
+#: admin/views/agents.php:261
+msgid "More for AI"
+msgstr ""
+
+#: admin/views/agents.php:264
+#: admin/views/settings.php:160
+msgid "AI crawlers"
+msgstr ""
+
+#: admin/views/agents.php:264
+msgid "block AI training, AI search or assistants fetching pages, each on its own."
+msgstr ""
+
+#: admin/views/agents.php:265
+msgid "a plain summary of the site for AI assistants."
+msgstr ""
+
+#: admin/views/alt.php:24
+msgid "No alt text"
+msgstr ""
+
+#: admin/views/alt.php:25
+#: admin/views/alt.php:148
+msgid "Decorative"
+msgstr ""
+
+#: admin/views/alt.php:26
+msgid "All images"
+msgstr ""
+
+#. translators: %d: number of images saved.
+#: admin/views/alt.php:39
+#, php-format
+msgid "%d image saved."
+msgid_plural "%d images saved."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of images saved.
+#. translators: %d: number of pages saved.
+#: admin/views/alt.php:39
+#: admin/views/bulk.php:92
+msgid "Nothing had changed, so nothing was saved."
+msgstr ""
+
+#. translators: %d: number of images.
+#: admin/views/alt.php:43
+#, php-format
+msgid "%d image could not be saved (it was deleted, or you may not edit it)."
+msgid_plural "%d images could not be saved (they were deleted, or you may not edit them)."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/alt.php:51
+msgid "Alt text tells screen reader users and search engines what a picture shows. Describe what matters about it on the page, in a short sentence. Mark images that are only decoration as decorative, so screen readers skip them."
+msgstr ""
+
+#: admin/views/alt.php:70
+msgid "A list of images in the media library with their alt text. The alt text saved here is the media library's own, so every page that uses the image gets it."
+msgstr ""
+
+#: admin/views/alt.php:71
+msgid "Write alt text only after looking at the image itself (image_url in the JSON data, which may be AVIF; the \"Edit in media library\" link shows it too). Describe what it shows that matters on the page it is used on, in one short sentence, usually under 125 characters. Do not start with \"image of\" or \"photo of\", do not stuff keywords and do not guess names, places or facts the image or page does not show."
+msgstr ""
+
+#: admin/views/alt.php:72
+msgid "Tick \"Decorative\" only for images that carry no information (backgrounds, dividers, ornaments). Decorative images print an empty alt so screen readers skip them; their alt text is cleared."
+msgstr ""
+
+#: admin/views/alt.php:73
+msgid "\"Use suggestion\" fills the field from the file name. It only appears when the file name is written in words; check it still describes the picture."
+msgstr ""
+
+#: admin/views/alt.php:74
+msgid "The filter links and search box at the top change the list and save nothing. Changes in the list are only saved by the \"Save changes\" button at the bottom; save before moving to another page of the list."
+msgstr ""
+
+#: admin/views/alt.php:75
+msgid "The options at the bottom of the screen have their own \"Save options\" button."
+msgstr ""
+
+#: admin/views/alt.php:116
+msgid "Search images"
+msgstr ""
+
+#: admin/views/alt.php:119
+#: admin/views/bulk.php:129
+#: admin/views/redirects.php:206
+#: admin/views/redirects.php:209
+msgid "Search"
+msgstr ""
+
+#: admin/views/alt.php:127
+msgid "Every image in the media library has alt text or is marked decorative."
+msgstr ""
+
+#: admin/views/alt.php:129
+msgid "No images match."
+msgstr ""
+
+#: admin/views/alt.php:145
+msgid "Preview"
+msgstr ""
+
+#: admin/views/alt.php:146
+msgid "Image"
+msgstr ""
+
+#: admin/views/alt.php:147
+msgid "Alt text"
+msgstr ""
+
+#. translators: %s: image title or file name.
+#: admin/views/alt.php:166
+#, php-format
+msgid "Open %s full size (opens in a new tab)"
+msgstr ""
+
+#. translators: %s: page title.
+#: admin/views/alt.php:189
+#, php-format
+msgid "Uploaded to: %s"
+msgstr ""
+
+#: admin/views/alt.php:191
+#: admin/views/bulk.php:243
+#: admin/views/llms.php:101
+#: admin/views/redirects.php:273
+#: admin/views/settings.php:223
+#: admin/views/settings.php:255
+#: admin/views/sitemaps.php:133
+#: admin/views/sitemaps.php:217
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: admin/views/alt.php:195
+msgid "Edit in media library"
+msgstr ""
+
+#. translators: %s: image file name.
+#: admin/views/alt.php:203
+#, php-format
+msgid "Alt text for %s"
+msgstr ""
+
+#: admin/views/alt.php:210
+#: admin/views/bulk.php:281
+msgid "too long"
+msgstr ""
+
+#: admin/views/alt.php:210
+msgid "characters, under 125 is best"
+msgstr ""
+
+#. translators: %s: suggested alt text.
+#: admin/views/alt.php:215
+#, php-format
+msgid "Use suggestion: \"%s\""
+msgstr ""
+
+#: admin/views/alt.php:219
+msgid "Decorative: prints an empty alt so screen readers skip it."
+msgstr ""
+
+#: admin/views/alt.php:220
+#: admin/views/bulk.php:295
+#: admin/views/bulk.php:335
+msgid "Not saved yet"
+msgstr ""
+
+#. translators: %s: image file name.
+#: admin/views/alt.php:229
+#, php-format
+msgid "%s is decorative"
+msgstr ""
+
+#. translators: 1: page number, 2: number of pages, 3: number of images.
+#: admin/views/alt.php:243
+#, php-format
+msgid "Page %1$d of %2$d (%3$s images)"
+msgstr ""
+
+#: admin/views/alt.php:245
+#: admin/views/bulk.php:350
+#: admin/views/redirects.php:301
+msgid "Previous"
+msgstr ""
+
+#: admin/views/alt.php:248
+#: admin/views/bulk.php:353
+#: admin/views/redirects.php:304
+msgid "Next"
+msgstr ""
+
+#: admin/views/alt.php:254
+msgid "Save before moving to another page of the list. Saved alt text goes into the media library, so every page using the image picks it up."
+msgstr ""
+
+#: admin/views/alt.php:264
+msgid "Automatic alt text"
+msgstr ""
+
+#: admin/views/alt.php:265
+msgid "Applied as pages are shown; nothing in your posts is changed, and alt text someone wrote for a spot is never replaced."
+msgstr ""
+
+#: admin/views/alt.php:274
+msgid "Use the media library's alt text on every page"
+msgstr ""
+
+#: admin/views/alt.php:275
+msgid "The editor copies an image's alt text into a post when the image is inserted, so alt text added to the library later never reaches older posts. With this on, images with no alt of their own use the library's. Recommended."
+msgstr ""
+
+#: admin/views/alt.php:281
+msgid "Fill in alt text from the file name on upload"
+msgstr ""
+
+#: admin/views/alt.php:282
+msgid "Only for file names written in words, such as red-kayak-on-lake-taupo.jpg. Camera names (IMG_2034), screenshots and one-word names are skipped. Saved to the media library, where you can improve it."
+msgstr ""
+
+#: admin/views/alt.php:288
+msgid "Use the file name for images that still have no alt text"
+msgstr ""
+
+#: admin/views/alt.php:289
+msgid "The same rule, applied as pages are shown, for images already in the library. A file name rarely says what matters about a picture, so writing alt text above is better."
+msgstr ""
+
+#: admin/views/alt.php:295
+#: admin/views/redirects.php:380
+msgid "Save options"
+msgstr ""
+
+#: admin/views/bulk.php:25
+msgid "Everything"
+msgstr ""
+
+#: admin/views/bulk.php:26
+msgid "Needs attention"
+msgstr ""
+
+#: admin/views/bulk.php:28
+#: admin/views/bulk.php:146
+msgid "Duplicate titles"
+msgstr ""
+
+#: admin/views/bulk.php:29
+#: admin/views/bulk.php:147
+msgid "Duplicate descriptions"
+msgstr ""
+
+#: admin/views/bulk.php:30
+#: admin/views/bulk.php:148
+msgid "Long titles"
+msgstr ""
+
+#: admin/views/bulk.php:31
+#: admin/views/bulk.php:149
+msgid "Long descriptions"
+msgstr ""
+
+#: admin/views/bulk.php:32
+msgid "Placeholder text (lorem ipsum)"
+msgstr ""
+
+#: admin/views/bulk.php:33
+#: admin/views/bulk.php:236
+msgid "Kept out of search results"
+msgstr ""
+
+#: admin/views/bulk.php:34
+msgid "Title from the template"
+msgstr ""
+
+#: admin/views/bulk.php:35
+msgid "Description from the template"
+msgstr ""
+
+#: admin/views/bulk.php:36
+msgid "Own title or description"
+msgstr ""
+
+#: admin/views/bulk.php:39
+msgid "own text"
+msgstr ""
+
+#: admin/views/bulk.php:40
+msgid "from Bricks"
+msgstr ""
+
+#: admin/views/bulk.php:41
+msgid "from the template"
+msgstr ""
+
+#: admin/views/bulk.php:42
+msgid "built-in default"
+msgstr ""
+
+#. translators: %d: number of other pages.
+#: admin/views/bulk.php:73
+#, php-format
+msgid "Same as %d other page"
+msgid_plural "Same as %d other pages"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/bulk.php:76
+msgid "Over 60 characters"
+msgstr ""
+
+#: admin/views/bulk.php:76
+msgid "Over 160 characters"
+msgstr ""
+
+#. translators: %d: number of pages saved.
+#: admin/views/bulk.php:92
+#, php-format
+msgid "%d page saved."
+msgid_plural "%d pages saved."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of pages.
+#: admin/views/bulk.php:96
+#, php-format
+msgid "%d page could not be saved (it was deleted, or you may not edit it)."
+msgid_plural "%d pages could not be saved (they were deleted, or you may not edit them)."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/bulk.php:105
+msgid "Every page's search title and description in one list, with what search results will show. Type over any of them and save; an empty field uses the template."
+msgstr ""
+
+#: admin/views/bulk.php:112
+msgid "Show"
+msgstr ""
+
+#: admin/views/bulk.php:114
+msgid "All posts and pages"
+msgstr ""
+
+#: admin/views/bulk.php:121
+msgid "Which"
+msgstr ""
+
+#: admin/views/bulk.php:135
+msgid "Include drafts"
+msgstr ""
+
+#: admin/views/bulk.php:138
+msgid "Filter"
+msgstr ""
+
+#: admin/views/bulk.php:144
+msgid "Need attention"
+msgstr ""
+
+#. translators: %s: number of items.
+#: admin/views/bulk.php:153
+#, php-format
+msgid "%s item:"
+msgid_plural "%s items:"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of items.
+#: admin/views/bulk.php:172
+#, php-format
+msgid "This site has more than %s posts or terms: the counts and the duplicate checks cover the first ones only."
+msgstr ""
+
+#: admin/views/bulk.php:180
+msgid "Nothing to list"
+msgstr ""
+
+#: admin/views/bulk.php:180
+#: admin/views/redirects.php:219
+msgid "Nothing found"
+msgstr ""
+
+#: admin/views/bulk.php:181
+msgid "No problems here: every title and description has a sensible length and none is used twice."
+msgstr ""
+
+#: admin/views/bulk.php:181
+msgid "No pages match this filter."
+msgstr ""
+
+#: admin/views/bulk.php:195
+msgid "Page"
+msgstr ""
+
+#. translators: 1: field name, 2: page name.
+#: admin/views/bulk.php:196
+#: admin/views/bulk.php:271
+msgid "Search title"
+msgstr ""
+
+#: admin/views/bulk.php:226
+msgid "(no title)"
+msgstr ""
+
+#: admin/views/bulk.php:239
+msgid "Still has lorem ipsum"
+msgstr ""
+
+#: admin/views/bulk.php:243
+msgid "View"
+msgstr ""
+
+#: admin/views/bulk.php:245
+msgid "Test in Google"
+msgstr ""
+
+#: admin/views/bulk.php:245
+msgid "(Rich Results Test, opens in a new tab)"
+msgstr ""
+
+#: admin/views/bulk.php:246
+msgid "Validate schema"
+msgstr ""
+
+#: admin/views/bulk.php:246
+msgid "(Schema.org validator, opens in a new tab)"
+msgstr ""
+
+#. translators: 1: field name, 2: page name.
+#: admin/views/bulk.php:271
+#, php-format
+msgid "%1$s for %2$s"
+msgstr ""
+
+#. translators: %d: characters search engines usually show.
+#: admin/views/bulk.php:281
+#, php-format
+msgid "characters, about %d shown"
+msgstr ""
+
+#. translators: 1: what the page prints, 2: where it comes from (own, from the template...).
+#: admin/views/bulk.php:290
+#, php-format
+msgid "Shows: %1$s (%2$s)"
+msgstr ""
+
+#. translators: %s: page name.
+#: admin/views/bulk.php:305
+#, php-format
+msgid "Focus keyword for %s"
+msgstr ""
+
+#. translators: 1: checks passed, 2: checks in all.
+#: admin/views/bulk.php:327
+#, php-format
+msgid "Found in %1$d of %2$d places"
+msgstr ""
+
+#. translators: %s: places the keyword is missing from.
+#: admin/views/bulk.php:332
+#, php-format
+msgid "Missing: %s"
+msgstr ""
+
+#. translators: 1: current page, 2: number of pages, 3: number of items.
+#: admin/views/bulk.php:348
+#, php-format
+msgid "Page %1$d of %2$d (%3$s items)"
+msgstr ""
+
+#. translators: %s: number of items.
+#: admin/views/bulk.php:357
+#, php-format
+msgid "%s item"
+msgid_plural "%s items"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/bulk.php:363
+msgid "Save before moving to another page of the list. Tokens such as {title} {sep} {site} work here too; the count shows the length once saved."
+msgstr ""
+
+#: admin/views/bulk.php:371
+msgid "This screen lists pages, posts or terms with the search title and description each one shows, and edits them in place. It is the same data as each page's own Search appearance fields."
+msgstr ""
+
+#: admin/views/bulk.php:372
+msgid "The Show, Which and Search controls at the top filter the list (they are links and a GET form, nothing is saved by them). \"Needs attention\" lists pages with no description, a title or description used by another published page, or one longer than search results show."
+msgstr ""
+
+#: admin/views/bulk.php:373
+msgid "Each row has a Search title field and a Description field holding the page's own value. An empty field uses the template, shown as the field placeholder and in the \"Shows:\" line. Only fields that were changed are saved, by the \"Save changes\" button at the bottom; changes on other pages of the list are not kept until saved."
+msgstr ""
+
+#: admin/views/bulk.php:374
+msgid "Write descriptions from the page's real content and never invent facts or offers. Titles: about 50 to 60 characters. Descriptions: about 120 to 155."
+msgstr ""
+
+#: admin/views/bulk.php:375
+msgid "The Focus keyword column holds each page's focus keyword (never printed) and says in how many of six places it appears: search title, start of the title, description, a heading, the page address, the opening text. Hover or read the hidden text for which ones are missing. Saved with the same button."
+msgstr ""
+
+#: admin/views/bulk.php:376
+msgid "Search engine settings (noindex, canonical) are not edited here; they are on each page's own Search appearance fields."
+msgstr ""
+
+#: admin/views/bulk.php:377
+msgid "\"Still has lorem ipsum\" marks pages whose text still holds placeholder copy: tell the site owner, do not write over page content from here."
+msgstr ""
+
+#: admin/views/bulk.php:378
+msgid "On a live site each published page has \"Test in Google\" (Google's Rich Results Test) and \"Validate schema\" (validator.schema.org) links. They open outside sites that fetch the public page; they are hidden on staging, which those tools cannot reach usefully."
+msgstr ""
+
+#: admin/views/checks.php:24
+msgid "This screen lists things on the site worth fixing, each with a link to where it is fixed. It changes nothing by itself."
+msgstr ""
+
+#: admin/views/checks.php:25
+msgid "\"Needs fixing\" items affect how the site appears in search; \"Worth a look\" items are smaller. An empty list means nothing was found."
+msgstr ""
+
+#: admin/views/checks.php:26
+msgid "\"Inspect a page\" fetches one published page of this site as a visitor without an account gets it and lists what search engines receive (title tags, description, canonical, robots rules, headings, structured data, sharing tags), compared with what SEOWard prints. It changes nothing. Tick \"past the page cache\" to tell an old cached copy from a real conflict."
+msgstr ""
+
+#: admin/views/checks.php:27
+msgid "\"Check every page\" inspects every page search engines may list, a few at a time, while the screen stays open, then adds what it found to this list. Nothing runs in the background."
+msgstr ""
+
+#: admin/views/checks.php:28
+msgid "\"Check for duplicate schema\" fetches the home page, the newest page and the newest post as a visitor would and lists structured data printed by the theme or another plugin next to SEOWard's. Only remove another plugin's schema when the site owner agrees."
+msgstr ""
+
+#: admin/views/checks.php:44
+msgid "What is worth fixing, and where. No score: a check either finds something or it does not."
+msgstr ""
+
+#: admin/views/checks.php:50
+#: includes/class-seoward-abilities.php:851
+msgid "Inspect a page"
+msgstr ""
+
+#: admin/views/checks.php:51
+msgid "See what search engines receive from a page, fetched the way a visitor without an account gets it, and where it differs from what SEOWard prints."
+msgstr ""
+
+#: admin/views/checks.php:55
+msgid "Address on this site"
+msgstr ""
+
+#: admin/views/checks.php:57
+msgid "A published page, post, category or the home page."
+msgstr ""
+
+#: admin/views/checks.php:61
+msgid "Fetch past the page cache"
+msgstr ""
+
+#: admin/views/checks.php:64
+#: admin/views/checks.php:129
+msgid "Inspect"
+msgstr ""
+
+#: admin/views/checks.php:100
+msgid "Nothing to fix was found."
+msgstr ""
+
+#: admin/views/checks.php:105
+#: admin/views/checks.php:137
+msgid "Check every page"
+msgstr ""
+
+#: admin/views/checks.php:106
+msgid "Inspects each page search engines may list, a few at a time, while this screen stays open. Nothing runs in the background, and nothing on your pages changes. What it finds joins the list above."
+msgstr ""
+
+#. translators: 1: pages checked, 2: how long ago.
+#: admin/views/checks.php:114
+#, php-format
+msgid "%1$d pages checked %2$s ago."
+msgstr ""
+
+#. translators: 1: pages checked, 2: pages in all.
+#: admin/views/checks.php:117
+#, php-format
+msgid "Stopped after %1$d of %2$d pages. Start again to check them all."
+msgstr ""
+
+#: admin/views/checks.php:138
+#: admin/views/import.php:353
+msgid "Stop"
+msgstr ""
+
+#: admin/views/checks.php:146
+msgid "Duplicate schema"
+msgstr ""
+
+#: admin/views/checks.php:147
+msgid "Themes and other plugins sometimes print their own description of the business or page next to SEOWard's. This fetches the home page, the newest page and the newest post as a visitor sees them and lists anything printed twice."
+msgstr ""
+
+#. translators: %s: error message.
+#: admin/views/checks.php:159
+#, php-format
+msgid "Could not fetch it: %s"
+msgstr ""
+
+#. translators: %s: schema types.
+#: admin/views/checks.php:166
+#, php-format
+msgid "Also printed outside SEOWard: %s"
+msgstr ""
+
+#: admin/views/checks.php:168
+msgid "SEOWard's schema was not on the page (a page cache may hold an old copy, or schema is turned off)."
+msgstr ""
+
+#: admin/views/checks.php:170
+msgid "Only SEOWard's schema."
+msgstr ""
+
+#. translators: %s: how long ago.
+#: admin/views/checks.php:178
+#, php-format
+msgid "Checked %s ago."
+msgstr ""
+
+#: admin/views/checks.php:183
+msgid "Check for duplicate schema"
+msgstr ""
+
+#: admin/views/import.php:18
+msgid "General"
+msgstr ""
+
+#: admin/views/import.php:19
+msgid "Templates (Titles and meta)"
+msgstr ""
+
+#: admin/views/import.php:20
+msgid "Who runs the site (Schema)"
+msgstr ""
+
+#: admin/views/import.php:21
+#: admin/views/settings.php:134
+msgid "Social sharing"
+msgstr ""
+
+#: admin/views/import.php:26
+msgid "Search engines (noindex)"
+msgstr ""
+
+#: admin/views/import.php:27
+#: admin/assets/editor.js:278
+msgid "Nofollow"
+msgstr ""
+
+#: admin/views/import.php:28
+#: admin/assets/editor.js:279
+msgid "No snippet"
+msgstr ""
+
+#: admin/views/import.php:32
+#: admin/assets/editor.js:283
+#: admin/assets/editor.js:589
+msgid "Share image"
+msgstr ""
+
+#: admin/views/import.php:51
+msgid "Posts and pages"
+msgstr ""
+
+#: admin/views/import.php:52
+#: admin/views/templates.php:18
+msgid "Categories and tags"
+msgstr ""
+
+#. translators: 1: posts or terms, 2: done so far, 3: total.
+#: admin/views/import.php:54
+#, php-format
+msgid "%1$s: %2$d of %3$d"
+msgstr ""
+
+#. translators: 1: items read, 2: items that would change.
+#: admin/views/import.php:56
+#, php-format
+msgid "%1$d items read, %2$d would change. Nothing was saved."
+msgstr ""
+
+#. translators: 1: items read, 2: items changed.
+#: admin/views/import.php:58
+#, php-format
+msgid "%1$d items read, %2$d changed."
+msgstr ""
+
+#. translators: 1: field, 2: how many would be written, 3: how many already set in Seoward.
+#: admin/views/import.php:60
+#, php-format
+msgid "%1$s: %2$d would be imported, %3$d already set in SEOWard (kept)"
+msgstr ""
+
+#. translators: 1: field, 2: how many written, 3: how many already set in Seoward.
+#: admin/views/import.php:62
+#, php-format
+msgid "%1$s: %2$d imported, %3$d already set in SEOWard (kept)"
+msgstr ""
+
+#. translators: 1: variable, 2: number of items.
+#: admin/views/import.php:64
+#, php-format
+msgid "%1$s has no SEOWard token, so it was left out of the text on %2$d items. Check those titles and descriptions."
+msgstr ""
+
+#. translators: 1: feature, 2: number of items.
+#: admin/views/import.php:66
+#, php-format
+msgid "Not imported: %1$s (%2$d items)."
+msgstr ""
+
+#: admin/views/import.php:67
+msgid "Examples"
+msgstr ""
+
+#: admin/views/import.php:68
+msgid "empty"
+msgstr ""
+
+#. translators: %s: error message.
+#: admin/views/import.php:70
+#, php-format
+msgid "The import stopped (%s). What was already imported is kept; run it again to carry on."
+msgstr ""
+
+#: admin/views/import.php:71
+msgid "Replace values already set in SEOWard with the imported ones? This cannot be undone from here."
+msgstr ""
+
+#: admin/views/import.php:72
+msgid "Page caches cleared:"
+msgstr ""
+
+#: admin/views/import.php:73
+msgid "Schema from Rank Math's schema builder"
+msgstr ""
+
+#. translators: 1: schema blocks, 2: pages.
+#: admin/views/import.php:75
+#, php-format
+msgid "%1$d schema blocks on %2$d pages."
+msgstr ""
+
+#. translators: %d: number of schema blocks.
+#: admin/views/import.php:77
+#, php-format
+msgid "%d became the page's schema type, with their own values kept on it"
+msgstr ""
+
+#. translators: %d: number of schema blocks.
+#: admin/views/import.php:79
+#, php-format
+msgid "%d merged into what SEOWard already prints (the page, the organisation or the website)"
+msgstr ""
+
+#. translators: %d: number of schema blocks.
+#: admin/views/import.php:81
+#, php-format
+msgid "%d kept as custom JSON-LD on the page"
+msgstr ""
+
+#. translators: %d: number of schema blocks.
+#: admin/views/import.php:83
+#, php-format
+msgid "%d left out because SEOWard prints the same thing itself (breadcrumbs, a copy of the organisation)"
+msgstr ""
+
+#. translators: %d: number of schema blocks.
+#: admin/views/import.php:85
+#, php-format
+msgid "%d could not be carried over (no type, or the page's schema is too large). Check these pages before switching."
+msgstr ""
+
+#: admin/views/import.php:86
+msgid "Every block is accounted for: none skipped."
+msgstr ""
+
+#. translators: 1: pages written, 2: pages kept.
+#: admin/views/import.php:88
+#, php-format
+msgid "Pages: %1$d imported, %2$d already have their own schema in SEOWard (kept)."
+msgstr ""
+
+#. translators: 1: pages that would be written, 2: pages kept.
+#: admin/views/import.php:90
+#, php-format
+msgid "Pages: %1$d would be imported, %2$d already have their own schema in SEOWard (kept)."
+msgstr ""
+
+#. translators: %d: number of schema blocks.
+#: admin/views/import.php:92
+#, php-format
+msgid "%d schema blocks give another page's address (the page was copied with its schema), so they are wrong on the site today:"
+msgstr ""
+
+#: admin/views/import.php:93
+msgid "They now use the page's own address."
+msgstr ""
+
+#: admin/views/import.php:94
+msgid "Tick \"Use each page's own address in its schema\" to correct them."
+msgstr ""
+
+#. translators: 1: templates found, 2: imported, 3: left behind.
+#: admin/views/import.php:96
+#, php-format
+msgid "Schema templates: %1$d found, %2$d imported with their conditions (see Schema, Schema templates), %3$d left behind."
+msgstr ""
+
+#. translators: 1: templates found, 2: would be imported, 3: left behind.
+#: admin/views/import.php:98
+#, php-format
+msgid "Schema templates: %1$d found, %2$d would be imported with their conditions, %3$d left behind."
+msgstr ""
+
+#. translators: %d: number of settings saved.
+#: admin/views/import.php:112
+#, php-format
+msgid "%d site setting saved."
+msgid_plural "%d site settings saved."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/import.php:119
+msgid "Copies titles, descriptions and other SEO settings from Yoast SEO, Rank Math, All in One SEO, SEOPress, The SEO Framework or Slim SEO. Nothing in the other plugin is changed, so you can check first, run it again, or switch back."
+msgstr ""
+
+#: admin/views/import.php:127
+msgid "This screen copies SEO data from another SEO plugin into SEOWard. It only reads the other plugin's data and never changes or deletes it."
+msgstr ""
+
+#: admin/views/import.php:128
+msgid "Choose the plugin with the links under \"Found on this site\". Each shows how many posts and terms carry its data."
+msgstr ""
+
+#: admin/views/import.php:129
+msgid "Step 1, posts and terms: \"Check first\" counts what would be imported and saves nothing. \"Import now\" saves. Values already set in SEOWard are kept unless \"Replace values already set in SEOWard\" is ticked; only tick it when the site owner asked. Keep the page open while it runs."
+msgstr ""
+
+#: admin/views/import.php:130
+msgid "Step 2, site settings: a table lists every site setting where the other plugin differs from SEOWard, with both values. Nothing is ticked at first. Tick the rows to take and press \"Save the ticked settings\". Search engine rows change whether a whole kind of page appears in search results: only take them when the site owner agrees."
+msgstr ""
+
+#: admin/views/import.php:131
+msgid "Rank Math: its schema builder is imported too. Each schema block becomes the page's schema type, is merged into what SEOWard prints, is kept as custom JSON-LD on the page, or is left out as a duplicate; the report counts each and must show none skipped before switching. Schema templates with display conditions arrive under Schema, Schema templates. \"Use each page's own address in its schema\" corrects schema copied from another page: only tick it when the site owner agrees. A page's imported schema can be put back from its change history."
+msgstr ""
+
+#: admin/views/import.php:132
+msgid "Variables the other plugin uses that SEOWard has no token for are left out of the imported text and listed, so those titles can be checked."
+msgstr ""
+
+#: admin/views/import.php:133
+msgid "SEOWard prints nothing while the other plugin is active. After importing, the site owner deactivates the other plugin to switch over."
+msgstr ""
+
+#: admin/views/import.php:134
+msgid "At the bottom, \"Copy settings between SEOWard sites\": download this site's blueprint (a JSON file of settings that suit any site), or upload one from another SEOWard site. \"Check only\" is ticked at first and lists what would change; untick it to save. Only apply a blueprint the site owner chose."
+msgstr ""
+
+#: admin/views/import.php:153
+msgid "Nothing to import"
+msgstr ""
+
+#: admin/views/import.php:154
+msgid "There is no data from Yoast SEO, Rank Math, All in One SEO, SEOPress, The SEO Framework or Slim SEO on this site. Their data stays in the database after they are deactivated, so it would be found here even then."
+msgstr ""
+
+#: admin/views/import.php:160
+msgid "Found on this site"
+msgstr ""
+
+#: admin/views/import.php:172
+msgid "Active"
+msgstr ""
+
+#. translators: 1: number of posts and pages, 2: number of terms.
+#: admin/views/import.php:177
+#, php-format
+msgid "%1$s posts and pages, %2$s categories and tags"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: admin/views/import.php:187
+#, php-format
+msgid "%s is still active, so SEOWard prints nothing yet. Import first, then deactivate it to switch over. Its data stays, so you can switch back."
+msgstr ""
+
+#. translators: %s: plugin name.
+#: admin/views/import.php:199
+#, php-format
+msgid "Step 1: posts, pages and categories from %s"
+msgstr ""
+
+#: admin/views/import.php:202
+msgid "Titles, descriptions, robots settings, canonical URLs, share titles, descriptions and images, focus keywords, breadcrumb titles, main categories, and the schema type where SEOWard has it."
+msgstr ""
+
+#: admin/views/import.php:204
+msgid "Rank Math's schema builder comes too: every schema on a page, and schema templates with their display conditions. The result below accounts for every block."
+msgstr ""
+
+#: admin/views/import.php:211
+msgid "Replace values already set in SEOWard (otherwise they are kept)"
+msgstr ""
+
+#: admin/views/import.php:216
+msgid "Use each page's own address in its schema"
+msgstr ""
+
+#: admin/views/import.php:218
+msgid "A page copied from another keeps the other page's address in its schema. \"Check first\" lists these. Ticked, the import corrects them; unticked, they come across as they are."
+msgstr ""
+
+#: admin/views/import.php:221
+msgid "Check first (changes nothing)"
+msgstr ""
+
+#: admin/views/import.php:222
+msgid "Import now"
+msgstr ""
+
+#: admin/views/import.php:224
+msgid "Keep this page open while it runs: it works through 50 items at a time."
+msgstr ""
+
+#: admin/views/import.php:228
+msgid "No posts, pages or categories carry its data."
+msgstr ""
+
+#: admin/views/import.php:235
+msgid "Step 2: site settings"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: admin/views/import.php:239
+#, php-format
+msgid "Where %s is set up differently from SEOWard. Nothing is ticked: tick what you want to take, the rest stays as it is."
+msgstr ""
+
+#: admin/views/import.php:244
+msgid "No differences: the site settings already match."
+msgstr ""
+
+#: admin/views/import.php:253
+msgid "Tick every row"
+msgstr ""
+
+#: admin/views/import.php:254
+msgid "Setting"
+msgstr ""
+
+#: admin/views/import.php:255
+msgid "SEOWard now"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: admin/views/import.php:259
+#, php-format
+msgid "From %s"
+msgstr ""
+
+#: admin/views/import.php:296
+msgid "Save the ticked settings"
+msgstr ""
+
+#: admin/views/import.php:305
+msgid "Copy settings between SEOWard sites"
+msgstr ""
+
+#: admin/views/import.php:306
+msgid "A blueprint is one small file with the settings that suit any site: templates, separator, sitemaps, AI crawler and robots.txt rules, image alt and sharing options, and who can change SEO. Who runs the site, verification codes, the default share image and IndexNow stay with each site. Page titles and descriptions are never in it."
+msgstr ""
+
+#: admin/views/import.php:319
+msgid "Download this site's blueprint"
+msgstr ""
+
+#: admin/views/import.php:325
+msgid "Blueprint file from another site"
+msgstr ""
+
+#: admin/views/import.php:330
+msgid "Check only: list what would change without saving"
+msgstr ""
+
+#: admin/views/import.php:333
+msgid "Use this blueprint"
+msgstr ""
+
+#. translators: %s: site the blueprint came from.
+#: admin/views/import.php:346
+#, php-format
+msgid "New sites in this network start from the blueprint of %s."
+msgstr ""
+
+#: admin/views/import.php:347
+msgid "Network: new sites start with SEOWard's own defaults."
+msgstr ""
+
+#: admin/views/import.php:351
+msgid "Start new sites in the network with this site's blueprint"
+msgstr ""
+
+#: admin/views/import.php:357
+msgid "Also from the command line: wp seoward blueprint export > file.json, and wp seoward blueprint apply file.json."
+msgstr ""
+
+#: admin/views/import.php:361
+msgid "SEOWard is not affiliated with Yoast, Rank Math, All in One SEO, SEOPress, The SEO Framework or Slim SEO. Also from the command line: wp seoward import."
+msgstr ""
+
+#: admin/views/llms.php:18
+#: admin/views/sitemaps.php:21
+msgid "Another SEO plugin is in charge"
+msgstr ""
+
+#: admin/views/llms.php:18
+msgid "While it is active, SEOWard does not serve llms.txt."
+msgstr ""
+
+#: admin/views/llms.php:20
+msgid "This site has no llms.txt."
+msgstr ""
+
+#: admin/views/llms.php:22
+#: admin/views/sitemaps.php:27
+msgid "Live"
+msgstr ""
+
+#: admin/views/llms.php:43
+msgid "A plain summary of the site and its main pages for AI assistants, at /llms.txt. Google has said its search does not use it and most AI crawlers do not read it yet, so treat it as a cheap extra, not a ranking factor."
+msgstr ""
+
+#: admin/views/llms.php:51
+msgid "Settings for the llms.txt file, a Markdown summary of the site for AI assistants served at /llms.txt. It is off by default."
+msgstr ""
+
+#: admin/views/llms.php:52
+msgid "The file starts with the site title and the website description (from Schema, else the tagline), then the \"Additional information\" text, then one list per ticked post type or taxonomy, each line a page's title, address and search description."
+msgstr ""
+
+#: admin/views/llms.php:53
+msgid "Pages set to noindex and kinds of pages whose template is noindex under Titles and meta are always left out; their boxes cannot be ticked."
+msgstr ""
+
+#: admin/views/llms.php:54
+msgid "\"Most items per list\" caps each list; posts are listed newest first, pages in menu order, terms with the most posts first."
+msgstr ""
+
+#: admin/views/llms.php:55
+msgid "Additional information is plain Markdown, written by the site owner. Only add facts the site owner gave or the site already shows."
+msgstr ""
+
+#: admin/views/llms.php:56
+#: admin/views/schema.php:83
+#: admin/views/settings.php:47
+#: admin/views/sitemaps.php:87
+msgid "Nothing is saved until the \"Save changes\" button at the bottom is pressed. The screen then reloads with a \"Settings saved.\" message."
+msgstr ""
+
+#: admin/views/llms.php:94
+msgid "Your llms.txt"
+msgstr ""
+
+#: admin/views/llms.php:95
+msgid "Built from your titles and descriptions and kept up to date as pages change. Nothing is written to disk."
+msgstr ""
+
+#: admin/views/llms.php:107
+msgid "This site has a real llms.txt file in its root folder. Web servers send that file instead, so this one does not appear until it is removed."
+msgstr ""
+
+#: admin/views/llms.php:112
+msgid "Publish an llms.txt file"
+msgstr ""
+
+#: admin/views/llms.php:119
+#: admin/views/sitemaps.php:183
+msgid "What goes in"
+msgstr ""
+
+#: admin/views/llms.php:120
+msgid "Tick the post types and taxonomies to list. Pages set to noindex are always left out."
+msgstr ""
+
+#: admin/views/llms.php:124
+msgid "Kinds of pages in llms.txt"
+msgstr ""
+
+#: admin/views/llms.php:140
+#: admin/views/sitemaps.php:205
+msgid "Kept out: set to noindex."
+msgstr ""
+
+#: admin/views/llms.php:145
+#: admin/views/sitemaps.php:215
+msgid "Change it under Titles and meta"
+msgstr ""
+
+#: admin/views/llms.php:150
+msgid "Most items per list"
+msgstr ""
+
+#: admin/views/llms.php:152
+msgid "Posts are listed newest first, pages in menu order, categories and tags with the most posts first."
+msgstr ""
+
+#: admin/views/llms.php:159
+msgid "Additional information"
+msgstr ""
+
+#: admin/views/llms.php:160
+msgid "Anything an assistant should know that the page lists do not say: what the business does, who it serves, where, key facts. Printed after the site description."
+msgstr ""
+
+#: admin/views/llms.php:164
+msgid "Text (Markdown)"
+msgstr ""
+
+#: admin/views/llms.php:165
+msgid ""
+"We are a family-run bike shop in Nelson, open since 1998.\n"
+"\n"
+"## Contact\n"
+"\n"
+"- [Contact us](https://example.com/contact/)"
+msgstr ""
+
+#: admin/views/llms.php:166
+msgid "Plain text or Markdown: ## for headings, - for list items, [text](address) for links. HTML tags are removed."
+msgstr ""
+
+#: admin/views/redirects.php:20
+msgid "301 Moved for good"
+msgstr ""
+
+#: admin/views/redirects.php:21
+msgid "302 Moved for now"
+msgstr ""
+
+#: admin/views/redirects.php:22
+msgid "307 Moved for now (keeps form data)"
+msgstr ""
+
+#: admin/views/redirects.php:23
+msgid "410 Gone (deleted on purpose)"
+msgstr ""
+
+#: admin/views/redirects.php:24
+msgid "451 Unavailable for legal reasons"
+msgstr ""
+
+#: admin/views/redirects.php:27
+msgid "Added by hand"
+msgstr ""
+
+#: admin/views/redirects.php:28
+#: includes/class-seoward-redirects.php:729
+msgid "Address changed"
+msgstr ""
+
+#: admin/views/redirects.php:29
+msgid "Imported"
+msgstr ""
+
+#: admin/views/redirects.php:81
+msgid "Skipped rules"
+msgstr ""
+
+#: admin/views/redirects.php:93
+msgid "Send visitors and search engines from old addresses to new ones, so links from other sites and old search results keep working."
+msgstr ""
+
+#: admin/views/redirects.php:101
+msgid "This screen manages redirects: an old address on this site (a path such as /old-page) sends visitors to a new address with a 301 (moved for good), 302 or 307 (moved for now), or answers 410 (gone) or 451 (legal reasons) with the 404 page."
+msgstr ""
+
+#: admin/views/redirects.php:102
+msgid "Add or change one with the form at the top and its \"Save redirect\" button. \"Old address\" is a path on this site; a full address on this site is shortened to its path. \"New address\" is a full address or a path. Use 301 unless the site owner says the move is temporary."
+msgstr ""
+
+#: admin/views/redirects.php:103
+msgid "Pattern rules use a regular expression on the path; $1, $2 in the new address take the matched groups. Only use them when the owner asked for a pattern: a loose pattern can redirect pages that should not move."
+msgstr ""
+
+#: admin/views/redirects.php:104
+msgid "Rules marked \"Address changed\" were added automatically when a page or term got a new address; they follow the item to wherever it lives now."
+msgstr ""
+
+#: admin/views/redirects.php:105
+msgid "Deleting is done by ticking rows and pressing \"Delete selected\". It cannot be undone."
+msgstr ""
+
+#: admin/views/redirects.php:106
+msgid "The 404 log (a tab, off by default) lists addresses visitors asked for that do not exist, with \"Redirect it\" links that fill the form. Turning it on stores every 404 address, so only do it when the owner asked."
+msgstr ""
+
+#: admin/views/redirects.php:107
+msgid "Never redirect a page that exists and that the owner did not ask to move."
+msgstr ""
+
+#: admin/views/redirects.php:123
+#: admin/views/redirects.php:192
+msgid "Save redirect"
+msgstr ""
+
+#: admin/views/redirects.php:141
+#: includes/class-seoward-blueprint.php:200
+msgid "404 log"
+msgstr ""
+
+#: admin/views/redirects.php:141
+#: admin/views/redirects.php:261
+msgid "off"
+msgstr ""
+
+#: admin/views/redirects.php:152
+msgid "Edit redirect"
+msgstr ""
+
+#: admin/views/redirects.php:152
+msgid "Add a redirect"
+msgstr ""
+
+#: admin/views/redirects.php:157
+msgid "Old address (required)"
+msgstr ""
+
+#: admin/views/redirects.php:161
+#: admin/views/redirects.php:237
+msgid "Type"
+msgstr ""
+
+#: admin/views/redirects.php:169
+msgid "New address"
+msgstr ""
+
+#: admin/views/redirects.php:175
+msgid "The old address is a pattern (regular expression)"
+msgstr ""
+
+#: admin/views/redirects.php:177
+msgid "For example ^/blog/(.*)$ with the new address /news/$1 moves a whole section. Patterns are checked against the path, ignoring upper and lower case."
+msgstr ""
+
+#: admin/views/redirects.php:179
+msgid "Note (optional)"
+msgstr ""
+
+#: admin/views/redirects.php:185
+msgid "This redirect is on"
+msgstr ""
+
+#: admin/views/redirects.php:194
+msgid "Cancel"
+msgstr ""
+
+#: admin/views/redirects.php:213
+msgid "The 404 log is off. Turn it on under \"Options\" below to see which missing addresses visitors ask for."
+msgstr ""
+
+#: admin/views/redirects.php:219
+msgid "No 404s logged"
+msgstr ""
+
+#: admin/views/redirects.php:219
+msgid "No redirects yet"
+msgstr ""
+
+#: admin/views/redirects.php:221
+msgid "When a published page or category gets a new address, SEOWard adds a redirect from the old one by itself."
+msgstr ""
+
+#: admin/views/redirects.php:233
+msgid "Select"
+msgstr ""
+
+#: admin/views/redirects.php:234
+msgid "Missing address"
+msgstr ""
+
+#: admin/views/redirects.php:234
+msgid "Old address"
+msgstr ""
+
+#: admin/views/redirects.php:236
+msgid "Goes to"
+msgstr ""
+
+#: admin/views/redirects.php:239
+msgid "Hits"
+msgstr ""
+
+#: admin/views/redirects.php:240
+msgid "Last seen"
+msgstr ""
+
+#: admin/views/redirects.php:240
+msgid "Last used"
+msgstr ""
+
+#: admin/views/redirects.php:241
+msgid "Actions"
+msgstr ""
+
+#: admin/views/redirects.php:258
+msgid "pattern"
+msgstr ""
+
+#: admin/views/redirects.php:277
+msgid "No new address"
+msgstr ""
+
+#. translators: %s: time span such as "3 days".
+#: admin/views/redirects.php:283
+#, php-format
+msgid "%s ago"
+msgstr ""
+
+#. translators: %s: time span such as "3 days".
+#: admin/views/redirects.php:283
+msgid "Never"
+msgstr ""
+
+#: admin/views/redirects.php:286
+msgid "Redirect it"
+msgstr ""
+
+#: admin/views/redirects.php:288
+msgid "Edit"
+msgstr ""
+
+#. translators: 1: current page, 2: number of pages, 3: number of rows.
+#: admin/views/redirects.php:299
+#, php-format
+msgid "Page %1$d of %2$d (%3$s rows)"
+msgstr ""
+
+#: admin/views/redirects.php:308
+msgid "Delete selected"
+msgstr ""
+
+#: admin/views/redirects.php:317
+msgid "Empty the 404 log"
+msgstr ""
+
+#: admin/views/redirects.php:326
+msgid "Import redirects"
+msgstr ""
+
+#: admin/views/redirects.php:327
+msgid "Copy redirects from another plugin. Its own redirects are left as they are; deactivate it afterwards so only one plugin answers."
+msgstr ""
+
+#: admin/views/redirects.php:331
+msgid "Import from"
+msgstr ""
+
+#. translators: 1: plugin name, 2: number of redirects.
+#: admin/views/redirects.php:338
+#, php-format
+msgid "%1$s (%2$s redirect)"
+msgid_plural "%1$s (%2$s redirects)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/redirects.php:346
+msgid "Replace redirects SEOWard already has for the same address"
+msgstr ""
+
+#: admin/views/redirects.php:360
+msgid "Options"
+msgstr ""
+
+#: admin/views/redirects.php:365
+msgid "Add a redirect when a published page, post or category gets a new address"
+msgstr ""
+
+#: admin/views/redirects.php:367
+msgid "Covers a new slug, a new parent page and a new category in the address, for the item and the pages under it."
+msgstr ""
+
+#: admin/views/redirects.php:370
+msgid "Log addresses that do not exist (404 log)"
+msgstr ""
+
+#. translators: 1: most addresses kept, 2: days.
+#: admin/views/redirects.php:375
+#, php-format
+msgid "Writes to the database on every 404, so leave it off unless you are looking for broken links. Keeps up to %1$s addresses and forgets those not seen for %2$d days. Only the address and how often it was asked for are kept, nothing about visitors."
+msgstr ""
+
+#: admin/views/schema.php:16
+msgid "Organisation"
+msgstr ""
+
+#: admin/views/schema.php:17
+msgid "Local business"
+msgstr ""
+
+#: admin/views/schema.php:18
+#: includes/class-seoward-schema-types.php:188
+msgid "Person"
+msgstr ""
+
+#. translators: %d: number of templates.
+#: admin/views/schema.php:59
+#, php-format
+msgid "%d schema template was not saved: its JSON-LD is not valid JSON, or is too long. The last saved version is kept."
+msgid_plural "%d schema templates were not saved: their JSON-LD is not valid JSON, or is too long. The last saved versions are kept."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/schema.php:67
+msgid "Tell search engines and AI assistants who is behind this site. SEOWard adds it to every page as structured data, along with the page itself and its breadcrumb trail."
+msgstr ""
+
+#: admin/views/schema.php:75
+msgid "This screen sets the site-wide structured data (JSON-LD schema) printed on every page: who publishes the site, plus a WebSite node. Each page also gets a WebPage node and a breadcrumb trail built automatically from its title, description and position on the site."
+msgstr ""
+
+#: admin/views/schema.php:76
+msgid "First choose who publishes the site: Organisation, Local business or Person. Organisation shows a kind of organisation (Corporation, Online business, NGO...); Local business shows the business type, opening hours and price range. A software or B2B company with no shop is an Organisation of kind Corporation; schema.org has no software company type, so its field goes in \"Topics\"."
+msgstr ""
+
+#: admin/views/schema.php:77
+msgid "Company details (legal name, other names, parent company, contact points, offices, topics) are optional. Contact points take one per line as \"Sales | phone | email | contact page address\" in any order. Offices take one per line as \"Name | one-line address | phone\"."
+msgstr ""
+
+#: admin/views/schema.php:78
+msgid "Returns (organisations and local businesses that sell goods): the return policy Google can show beside products. Leave \"Not stated\" unless the site owner gave the policy; it must match the returns page."
+msgstr ""
+
+#: admin/views/schema.php:79
+msgid "The Website section sets the schema language (empty uses the WordPress site language), a website description separate from the tagline, and an optional search box action."
+msgstr ""
+
+#: admin/views/schema.php:80
+msgid "Empty fields are left out of the schema. An empty name uses the site title, and an empty logo uses the theme logo or the site icon."
+msgstr ""
+
+#: admin/views/schema.php:81
+msgid "Opening hours take one line per rule in schema.org format, such as \"Mo-Fr 08:00-17:00\" or \"Sa 09:00-12:00\". Social profiles take one full address per line."
+msgstr ""
+
+#: admin/views/schema.php:82
+msgid "Only enter details the site owner has given or that already appear on the site, such as the contact page. Wrong addresses or phone numbers in schema can mislead search engines."
+msgstr ""
+
+#: admin/views/schema.php:84
+msgid "Below that form, \"Schema templates\" is a separate form with its own \"Save templates\" button. A template is JSON-LD printed on every page that matches its rules, one rule per line: site (every page), singular (every single post or page), post_type:post, post:123 (one item by ID), archive (every listing), taxonomy:category, term:category:12. A line starting with \"not\" leaves pages out. A node whose @id is one SEOWard prints (the publisher, the WebSite, {url}#webpage, {url}#main) adds to that node instead of standing beside it. Text can use tokens such as {seo_title}, {seo_description}, {url} and {featured_image}. Templates imported from Rank Math arrive here. Only add or change one when the site owner asked, and only with facts the pages show."
+msgstr ""
+
+#: admin/views/schema.php:124
+msgid "Turn this off if another plugin or the theme already prints schema for the whole site."
+msgstr ""
+
+#: admin/views/schema.php:130
+msgid "Print schema on every page"
+msgstr ""
+
+#: admin/views/schema.php:137
+msgid "Who runs this site"
+msgstr ""
+
+#: admin/views/schema.php:138
+msgid "The publisher every page points to. Choose Local business for a trade, clinic, shop or anyone customers visit or call."
+msgstr ""
+
+#: admin/views/schema.php:142
+msgid "Publisher type"
+msgstr ""
+
+#: admin/views/schema.php:152
+msgid "Kind of organisation"
+msgstr ""
+
+#: admin/views/schema.php:158
+msgid "A company, including a software or B2B firm, is a Corporation. \"Organization\" is fine when nothing fits."
+msgstr ""
+
+#: admin/views/schema.php:162
+#: includes/class-seoward-schema-types.php:200
+msgid "Type of business"
+msgstr ""
+
+#: admin/views/schema.php:168
+msgid "The closest match. \"Local Business\" is fine when nothing fits."
+msgstr ""
+
+#: admin/views/schema.php:172
+#: admin/views/schema.php:357
+#: includes/class-seoward-import.php:1103
+#: includes/class-seoward-schema-types.php:191
+msgid "Name"
+msgstr ""
+
+#: admin/views/schema.php:175
+msgid "Logo or photo URL"
+msgstr ""
+
+#: admin/views/schema.php:178
+msgid "No logo yet: the theme logo and site icon are missing or smaller than 112 by 112 pixels, which Google ignores. Paste the address of a square image at least that big."
+msgstr ""
+
+#: admin/views/schema.php:179
+msgid "A square image of at least 112 by 112 pixels. Leave empty to use the theme logo or site icon. AVIF and WebP logos are printed as a PNG copy, made when you save."
+msgstr ""
+
+#: admin/views/schema.php:182
+msgid "Short description"
+msgstr ""
+
+#: admin/views/schema.php:182
+msgid "One sentence on what you do and where."
+msgstr ""
+
+#: admin/views/schema.php:189
+msgid "Contact and location"
+msgstr ""
+
+#: admin/views/schema.php:190
+msgid "Use the same details as your Google Business Profile and contact page, so every source agrees."
+msgstr ""
+
+#: admin/views/schema.php:194
+#: includes/class-seoward-import.php:1106
+#: includes/class-seoward-schema-types.php:202
+msgid "Phone"
+msgstr ""
+
+#: admin/views/schema.php:195
+#: includes/class-seoward-import.php:1105
+msgid "Email"
+msgstr ""
+
+#: admin/views/schema.php:199
+#: includes/class-seoward-import.php:1107
+#: includes/class-seoward-schema-types.php:83
+msgid "Street address"
+msgstr ""
+
+#: admin/views/schema.php:200
+#: includes/class-seoward-import.php:1108
+#: includes/class-seoward-schema-types.php:84
+msgid "Town or city"
+msgstr ""
+
+#: admin/views/schema.php:201
+#: includes/class-seoward-import.php:1109
+#: includes/class-seoward-schema-types.php:85
+msgid "Region"
+msgstr ""
+
+#: admin/views/schema.php:202
+#: includes/class-seoward-import.php:1110
+#: includes/class-seoward-schema-types.php:86
+msgid "Postcode"
+msgstr ""
+
+#: admin/views/schema.php:203
+#: includes/class-seoward-schema-types.php:87
+msgid "Country code"
+msgstr ""
+
+#: admin/views/schema.php:203
+msgid "Two letters, such as NZ or AU."
+msgstr ""
+
+#: admin/views/schema.php:207
+#: includes/class-seoward-schema-types.php:111
+msgid "Areas served"
+msgstr ""
+
+#: admin/views/schema.php:207
+msgid "Separate places with commas, such as Auckland, Waikato."
+msgstr ""
+
+#: admin/views/schema.php:211
+#: includes/class-seoward-import.php:1112
+#: includes/class-seoward-schema-types.php:204
+msgid "Opening hours"
+msgstr ""
+
+#: admin/views/schema.php:211
+msgid "One line each, such as Mo-Fr 08:00-17:00 or Sa 09:00-12:00. Days: Mo Tu We Th Fr Sa Su."
+msgstr ""
+
+#: admin/views/schema.php:212
+#: includes/class-seoward-import.php:1113
+msgid "Price range"
+msgstr ""
+
+#: admin/views/schema.php:212
+msgid "Optional, such as $$ or $50-$200."
+msgstr ""
+
+#: admin/views/schema.php:220
+msgid "Company details"
+msgstr ""
+
+#: admin/views/schema.php:221
+msgid "Optional. They help search engines and AI assistants tell your company apart from others with a similar name."
+msgstr ""
+
+#: admin/views/schema.php:225
+msgid "Legal name"
+msgstr ""
+
+#: admin/views/schema.php:225
+msgid "The registered name, such as \"Example Holdings Inc.\", when it differs from the name above."
+msgstr ""
+
+#: admin/views/schema.php:227
+msgid "Other names"
+msgstr ""
+
+#: admin/views/schema.php:227
+msgid "Abbreviations or former names, one per line."
+msgstr ""
+
+#: admin/views/schema.php:230
+msgid "Parent company"
+msgstr ""
+
+#: admin/views/schema.php:230
+msgid "The group this company belongs to."
+msgstr ""
+
+#: admin/views/schema.php:231
+msgid "Parent company website"
+msgstr ""
+
+#: admin/views/schema.php:235
+msgid "Topics"
+msgstr ""
+
+#: admin/views/schema.php:235
+msgid "What you are expert in, separated by commas, such as \"transit maps, GTFS, timetables\"."
+msgstr ""
+
+#: admin/views/schema.php:236
+msgid "Contact points"
+msgstr ""
+
+#: admin/views/schema.php:236
+msgid "One per line: what it is for, then a phone, email or contact page address, separated by |."
+msgstr ""
+
+#: admin/views/schema.php:240
+msgid "Offices"
+msgstr ""
+
+#: admin/views/schema.php:240
+msgid "One per line: name | address on one line | phone (optional). The main address above stays the head office."
+msgstr ""
+
+#: admin/views/schema.php:248
+msgid "Returns"
+msgstr ""
+
+#: admin/views/schema.php:249
+msgid "For shops. Google reads a store's return policy from here and can show it beside your products. Leave \"Not stated\" if you do not sell goods."
+msgstr ""
+
+#: admin/views/schema.php:254
+msgid "Return policy"
+msgstr ""
+
+#: admin/views/schema.php:256
+#: admin/views/schema.php:270
+#: admin/views/schema.php:278
+msgid "Not stated"
+msgstr ""
+
+#: admin/views/schema.php:257
+msgid "Returns within a number of days"
+msgstr ""
+
+#: admin/views/schema.php:258
+msgid "Returns at any time"
+msgstr ""
+
+#: admin/views/schema.php:259
+msgid "No returns"
+msgstr ""
+
+#: admin/views/schema.php:263
+msgid "Days to return"
+msgstr ""
+
+#: admin/views/schema.php:263
+msgid "For \"within a number of days\"."
+msgstr ""
+
+#: admin/views/schema.php:264
+#: includes/class-seoward-import.php:1111
+msgid "Country"
+msgstr ""
+
+#: admin/views/schema.php:264
+msgid "Two letters, such as NZ. Empty uses the address country."
+msgstr ""
+
+#: admin/views/schema.php:268
+msgid "Who pays for returns"
+msgstr ""
+
+#: admin/views/schema.php:271
+msgid "Free returns"
+msgstr ""
+
+#: admin/views/schema.php:272
+msgid "The customer"
+msgstr ""
+
+#: admin/views/schema.php:276
+msgid "How to return"
+msgstr ""
+
+#: admin/views/schema.php:279
+msgid "By post"
+msgstr ""
+
+#: admin/views/schema.php:280
+msgid "In store"
+msgstr ""
+
+#: admin/views/schema.php:284
+msgid "Returns policy page"
+msgstr ""
+
+#: admin/views/schema.php:284
+msgid "The page that explains returns."
+msgstr ""
+
+#: admin/views/schema.php:291
+msgid "Website"
+msgstr ""
+
+#: admin/views/schema.php:292
+msgid "How the site itself is described in the schema."
+msgstr ""
+
+#: admin/views/schema.php:296
+msgid "Website description"
+msgstr ""
+
+#: admin/views/schema.php:296
+msgid "Leave empty to use the tagline. Use this when the tagline is a slogan rather than a description."
+msgstr ""
+
+#: admin/views/schema.php:297
+msgid "A language code such as en-US or en-NZ. Leave empty to use the site language from Settings, General."
+msgstr ""
+
+#: admin/views/schema.php:302
+msgid "Describe the site search (SearchAction)"
+msgstr ""
+
+#: admin/views/schema.php:304
+msgid "Tells search engines and assistants how to search this site. Google stopped showing its sitelinks search box in 2024, so this is optional."
+msgstr ""
+
+#: admin/views/schema.php:311
+msgid "Facebook, Instagram, LinkedIn, YouTube, Google Business Profile and similar. This is how search engines and AI assistants connect them to you."
+msgstr ""
+
+#: admin/views/schema.php:314
+msgid "Profile URLs"
+msgstr ""
+
+#: admin/views/schema.php:314
+#: includes/class-seoward-schema-types.php:193
+msgid "One full address per line."
+msgstr ""
+
+#: admin/views/schema.php:337
+msgid "Schema templates"
+msgstr ""
+
+#: admin/views/schema.php:338
+msgid "Extra JSON-LD for every page that matches a rule, instead of pasting it into each page. Most sites need none: a page's own schema is set when editing the page."
+msgstr ""
+
+#: admin/views/schema.php:339
+msgid "Rules, one per line: site (every page), singular (every single post or page), post_type:post, post:123 (one item by its ID), archive (every listing), taxonomy:category, term:category:12. Start a line with \"not\" to leave pages out, such as \"not post:45\"."
+msgstr ""
+
+#: admin/views/schema.php:340
+msgid "JSON-LD: one object or a list. A node with the @id of one SEOWard prints (the publisher, the WebSite, {url}#webpage, {url}#main) adds to that node; anything else is printed beside it. Text can use {seo_title}, {seo_description}, {url}, {featured_image}, {title}, {excerpt}, {author}, {date_iso} and {modified_iso}."
+msgstr ""
+
+#. translators: %s: template title.
+#: admin/views/schema.php:352
+msgid "Add a template"
+msgstr ""
+
+#. translators: %s: template title.
+#: admin/views/schema.php:352
+#, php-format
+msgid "Template: %s"
+msgstr ""
+
+#: admin/views/schema.php:361
+msgid "Where it prints"
+msgstr ""
+
+#: admin/views/schema.php:364
+msgid "No rules: this template prints nowhere."
+msgstr ""
+
+#: admin/views/schema.php:368
+msgid "JSON-LD"
+msgstr ""
+
+#: admin/views/schema.php:374
+msgid "Delete this template"
+msgstr ""
+
+#: admin/views/schema.php:382
+msgid "Save templates"
+msgstr ""
+
+#: admin/views/settings.php:22
+msgid "Your theme writes its own title tag instead of letting WordPress do it, so SEOWard cannot set page titles. Descriptions, robots and canonicals still work. Ask the theme author to add support for \"title-tag\"."
+msgstr ""
+
+#: admin/views/settings.php:28
+msgid "Everything here is free and always will be. No upgrades, no locked options."
+msgstr ""
+
+#: admin/views/settings.php:36
+msgid "Settings for the whole plugin: the title separator, what happens while another SEO plugin is active, and what happens to the data when the plugin is deleted. Page titles and descriptions are set under SEOWard > Titles and meta, not here."
+msgstr ""
+
+#: admin/views/settings.php:37
+msgid "The separator is a row of radio buttons. The chosen one replaces {sep} in every title."
+msgstr ""
+
+#: admin/views/settings.php:38
+msgid "Social sharing controls the Open Graph and X card tags shown when a page is shared. They reuse each page's search title and description; the default share image is used when a page has no featured image."
+msgstr ""
+
+#: admin/views/settings.php:39
+msgid "Share cards: when ticked, SEOWard cuts a 1200x630 JPEG from each page's share or featured image when the page is saved, and shares that instead."
+msgstr ""
+
+#: admin/views/settings.php:40
+msgid "robots.txt rules are added to the end of WordPress's own robots.txt. A wrong rule can hide the whole site from search engines: only add rules the site owner asked for."
+msgstr ""
+
+#: admin/views/settings.php:41
+msgid "AI crawlers: each box blocks one kind of AI crawler in robots.txt. Blocking \"AI search\" stops the site being cited in ChatGPT search, Perplexity and similar answers. Only tick these when the site owner asked."
+msgstr ""
+
+#: admin/views/settings.php:42
+msgid "Site verification takes the code (or whole meta tag) from Google Search Console, Bing Webmaster Tools and the others; it is printed on the home page only."
+msgstr ""
+
+#: admin/views/settings.php:43
+msgid "Who can change SEO limits the SEOWard fields to editors or administrators; others still edit their pages. Only change it when the site owner asked."
+msgstr ""
+
+#: admin/views/settings.php:44
+msgid "IndexNow sends page addresses to an outside service (api.indexnow.org). Only turn it on when the site owner agreed. The \"Submit every page now\" button below the form sends every indexable page once, for example at launch."
+msgstr ""
+
+#: admin/views/settings.php:45
+msgid "The option to print SEOWard tags while another SEO plugin is active gives pages two titles and two descriptions unless that plugin's output is turned off. Leave it unticked unless the site owner asks for it."
+msgstr ""
+
+#: admin/views/settings.php:46
+msgid "The option to delete all SEOWard data takes effect when the plugin is deleted, and the titles and descriptions cannot be recovered afterwards. Only tick it when the site owner has asked for their SEO data to be removed."
+msgstr ""
+
+#: admin/views/settings.php:104
+#: includes/class-seoward-blueprint.php:190
+#: includes/class-seoward-import.php:1066
+msgid "Title separator"
+msgstr ""
+
+#: admin/views/settings.php:105
+msgid "What {sep} prints between parts of a title, as in \"About us | Your Site\"."
+msgstr ""
+
+#: admin/views/settings.php:109
+#: admin/assets/breadcrumbs-block.js:33
+msgid "Separator"
+msgstr ""
+
+#: admin/views/settings.php:112
+msgid "vertical bar"
+msgstr ""
+
+#: admin/views/settings.php:113
+msgid "dash"
+msgstr ""
+
+#: admin/views/settings.php:114
+msgid "hyphen"
+msgstr ""
+
+#: admin/views/settings.php:115
+msgid "middle dot"
+msgstr ""
+
+#: admin/views/settings.php:116
+msgid "bullet"
+msgstr ""
+
+#: admin/views/settings.php:117
+msgid "slash"
+msgstr ""
+
+#: admin/views/settings.php:118
+msgid "right angle quote"
+msgstr ""
+
+#: admin/views/settings.php:135
+msgid "The title, description and picture Facebook, LinkedIn, X and messaging apps show when someone shares a page (Open Graph and X card tags). They follow each page's search title and description."
+msgstr ""
+
+#: admin/views/settings.php:141
+msgid "Print social sharing tags (and turn off the theme's own, such as Bricks')"
+msgstr ""
+
+#: admin/views/settings.php:144
+msgid "Default share image URL"
+msgstr ""
+
+#: admin/views/settings.php:146
+msgid "Used when a page has no featured image. A JPEG or PNG of 1200 by 630 pixels works everywhere; Facebook cannot show AVIF."
+msgstr ""
+
+#: admin/views/settings.php:151
+msgid "Make 1200 by 630 JPEG share cards from media library images"
+msgstr ""
+
+#: admin/views/settings.php:153
+msgid "Cut from the middle of the share or featured image when a page is saved, so every network shows a full-size picture, even from AVIF or WebP uploads. Images that already fit, and images under 600 pixels wide, are left as they are. Existing pages get theirs on their next save, or all at once with \"wp seoward cards\"."
+msgstr ""
+
+#: admin/views/settings.php:161
+msgid "Choose which AI companies may read the site, by what they do with it. Nothing is blocked until you tick a box. Search engines such as Google and Bing are never affected."
+msgstr ""
+
+#: admin/views/settings.php:165
+msgid "AI crawlers to block"
+msgstr ""
+
+#: admin/views/settings.php:187
+msgid "Ask every crawler not to use the site for AI training"
+msgstr ""
+
+#: admin/views/settings.php:190
+msgid "Adds the shared AI training opt-out (User-agent: __usage_ai-training), which Google, Microsoft, Anthropic and OpenAI have said they will honour, plus the IETF \"Content-Usage\" and Cloudflare \"Content-Signal\" lines. Search is not affected. A request, not a lock: crawlers that ignore robots.txt ignore this too."
+msgstr ""
+
+#: admin/views/settings.php:191
+msgid "Google's AI Overviews and AI Mode are not controlled here: they come from Google's ordinary search crawler. Google Search Console has a setting for them (Settings, Search generative AI)."
+msgstr ""
+
+#: admin/views/settings.php:193
+msgid "Search engines are discouraged on this site, so WordPress already asks every crawler to stay away and these lines are left out until launch."
+msgstr ""
+
+#: admin/views/settings.php:201
+msgid "Site verification"
+msgstr ""
+
+#: admin/views/settings.php:202
+msgid "Prove to a search engine's webmaster tools that the site is yours. Paste the code they give you, or the whole meta tag. Printed on the home page only."
+msgstr ""
+
+#: admin/views/settings.php:211
+msgid "Google Search Console can also verify through your domain's DNS, which keeps working if the site changes plugins or themes."
+msgstr ""
+
+#: admin/views/settings.php:217
+msgid "robots.txt"
+msgstr ""
+
+#. translators: %s: link to the site's robots.txt.
+#: admin/views/settings.php:222
+#, php-format
+msgid "Your own rules, added to the end of WordPress's %s after the AI crawler rules above, such as blocking a folder. WordPress already lists the sitemap there."
+msgstr ""
+
+#: admin/views/settings.php:230
+msgid "This site has a real robots.txt file in its root folder. Web servers send that file instead, so these rules do not appear until it is removed."
+msgstr ""
+
+#: admin/views/settings.php:233
+msgid "Extra rules"
+msgstr ""
+
+#: admin/views/settings.php:235
+msgid "One rule per line. A wrong \"Disallow: /\" under \"User-agent: *\" hides the whole site from search engines. While search engines are discouraged (staging), these lines are left out."
+msgstr ""
+
+#: admin/views/settings.php:242
+msgid "IndexNow"
+msgstr ""
+
+#: admin/views/settings.php:243
+msgid "Tell Bing, Yandex, Seznam and Naver straight away when a page is published or updated. Google does not take part: submit the sitemap once in Google Search Console instead."
+msgstr ""
+
+#: admin/views/settings.php:249
+msgid "Submit published and updated pages to IndexNow"
+msgstr ""
+
+#: admin/views/settings.php:251
+msgid "Sends the page addresses (nothing else) to api.indexnow.org, which shares them with the search engines above. Pages kept out of search results are never sent, and nothing is sent while search engines are discouraged."
+msgstr ""
+
+#: admin/views/settings.php:254
+msgid "Key file:"
+msgstr ""
+
+#. translators: 1: number of pages, 2: how long ago.
+#: admin/views/settings.php:261
+#, php-format
+msgid "Last full submission: %1$s pages, %2$s ago."
+msgstr ""
+
+#: admin/views/settings.php:271
+#: admin/views/settings.php:283
+#: includes/class-seoward-blueprint.php:198
+msgid "Who can change SEO"
+msgstr ""
+
+#: admin/views/settings.php:272
+msgid "Who sees and saves the SEOWard fields in the page editor, Quick Edit and category screens. Useful when clients edit their own pages but should leave titles and search settings alone."
+msgstr ""
+
+#: admin/views/settings.php:277
+msgid "Anyone who can edit the page"
+msgstr ""
+
+#: admin/views/settings.php:278
+msgid "Editors and administrators"
+msgstr ""
+
+#: admin/views/settings.php:279
+msgid "Administrators only"
+msgstr ""
+
+#: admin/views/settings.php:291
+msgid "Everyone else still edits the page itself; the SEO fields are hidden from them and their saves leave SEO values alone. AI assistants working as that user follow the same rule."
+msgstr ""
+
+#: admin/views/settings.php:297
+msgid "Other SEO plugins"
+msgstr ""
+
+#: admin/views/settings.php:298
+msgid "Two SEO plugins printing titles and descriptions give search engines mixed signals, so SEOWard stands by while another one is active."
+msgstr ""
+
+#: admin/views/settings.php:303
+msgid "None detected"
+msgstr ""
+
+#: admin/views/settings.php:304
+msgid "SEOWard is in charge of titles and meta."
+msgstr ""
+
+#: admin/views/settings.php:307
+msgid "is active."
+msgstr ""
+
+#: admin/views/settings.php:313
+msgid "Print SEOWard's tags even while another SEO plugin is active"
+msgstr ""
+
+#: admin/views/settings.php:315
+msgid "Only for a short changeover, with the other plugin's output turned off. SEOWard is not affiliated with any other SEO plugin."
+msgstr ""
+
+#: admin/views/settings.php:323
+#: admin/assets/editor.js:293
+msgid "Recent changes"
+msgstr ""
+
+#: admin/views/settings.php:324
+msgid "The last SEOWard settings saves, so a change never goes unexplained. Each page keeps its own recent changes too (page editor, Advanced tab)."
+msgstr ""
+
+#. translators: 1: how long ago, 2: person.
+#: admin/views/settings.php:332
+#, php-format
+msgid "%1$s ago by %2$s"
+msgstr ""
+
+#. translators: 1: how long ago, 2: person.
+#: admin/views/settings.php:332
+msgid "the system"
+msgstr ""
+
+#: admin/views/settings.php:344
+msgid "Your data"
+msgstr ""
+
+#: admin/views/settings.php:345
+msgid "Deactivating never deletes anything. Deleting the plugin keeps your titles and descriptions unless you tick this."
+msgstr ""
+
+#: admin/views/settings.php:351
+msgid "Delete all SEOWard settings, titles and descriptions when the plugin is deleted"
+msgstr ""
+
+#: admin/views/settings.php:366
+msgid "Launching?"
+msgstr ""
+
+#: admin/views/settings.php:367
+msgid "Submit every page search engines may show to IndexNow in one go. Once is enough; after that, changes are sent as they are saved."
+msgstr ""
+
+#: admin/views/settings.php:370
+msgid "Submit every page now"
+msgstr ""
+
+#: admin/views/sitemaps.php:21
+msgid "While it is active, its sitemap settings apply, not these."
+msgstr ""
+
+#: admin/views/sitemaps.php:23
+msgid "This site has no XML sitemap. Search engines still find pages through links."
+msgstr ""
+
+#: admin/views/sitemaps.php:25
+msgid "Hidden until launch"
+msgstr ""
+
+#: admin/views/sitemaps.php:25
+msgid "WordPress turns sitemaps off while search engines are discouraged (Settings, Reading). It appears at the address below once that is unticked."
+msgstr ""
+
+#: admin/views/sitemaps.php:64
+msgid "The list of pages search engines are invited to crawl. Built on WordPress's own sitemap, without the pages you keep out of search."
+msgstr ""
+
+#: admin/views/sitemaps.php:81
+msgid "Settings for the XML sitemap. It is WordPress's own sitemap with SEOWard's changes: pages set to noindex, and kinds of pages whose template is noindex under Titles and meta, are always left out."
+msgstr ""
+
+#: admin/views/sitemaps.php:82
+msgid "The address choice: \"sitemap_index.xml\" serves the sitemap at /sitemap_index.xml with parts named like post-sitemap.xml, the names Yoast SEO, Rank Math, All in One SEO and SEOPress use, so a sitemap already submitted in Google Search Console keeps working. \"wp-sitemap.xml\" keeps WordPress's names and redirects the others to them. Either way both addresses keep working."
+msgstr ""
+
+#: admin/views/sitemaps.php:83
+msgid "The \"What goes in\" checkboxes leave a whole post type (custom post types included), taxonomy or the author archives out of the sitemap without hiding them from search. Author archives are unticked by default. Boxes that cannot be ticked belong to kinds of pages set to noindex under Titles and meta."
+msgstr ""
+
+#: admin/views/sitemaps.php:84
+msgid "Page builder templates (such as Bricks templates) are layouts used inside other pages. They are unticked by default; only tick them when the site owner asked."
+msgstr ""
+
+#: admin/views/sitemaps.php:85
+msgid "Turning the sitemap off removes it for every search engine. Only do it when the site owner asked."
+msgstr ""
+
+#: admin/views/sitemaps.php:86
+msgid "While \"Discourage search engines\" is ticked (staging), WordPress hides every sitemap address; that is expected."
+msgstr ""
+
+#: admin/views/sitemaps.php:126
+msgid "Your sitemap"
+msgstr ""
+
+#: admin/views/sitemaps.php:127
+msgid "Submit this address once in Google Search Console and Bing Webmaster Tools. WordPress also lists it in robots.txt, where other search engines find it."
+msgstr ""
+
+#: admin/views/sitemaps.php:139
+msgid "Another plugin or the theme has switched WordPress's sitemap off."
+msgstr ""
+
+#: admin/views/sitemaps.php:146
+msgid "Publish an XML sitemap"
+msgstr ""
+
+#: admin/views/sitemaps.php:153
+msgid "Address"
+msgstr ""
+
+#: admin/views/sitemaps.php:154
+msgid "Moving from Yoast SEO, Rank Math, All in One SEO or SEOPress? Keep their address so the sitemap you already submitted carries on working."
+msgstr ""
+
+#: admin/views/sitemaps.php:158
+msgid "Sitemap address"
+msgstr ""
+
+#: admin/views/sitemaps.php:163
+msgid "with parts such as post-sitemap.xml and category-sitemap.xml, the names Yoast SEO and Rank Math use. /sitemap.xml and /sitemaps.xml redirect here."
+msgstr ""
+
+#: admin/views/sitemaps.php:170
+msgid "WordPress's own names. The other plugins' addresses redirect to the matching WordPress sitemap."
+msgstr ""
+
+#: admin/views/sitemaps.php:174
+msgid "Either way /wp-sitemap.xml keeps working, and both list the same pages."
+msgstr ""
+
+#: admin/views/sitemaps.php:176
+msgid "This site uses plain permalinks, so only WordPress's own sitemap address works. Choose another permalink structure under Settings, Permalinks to use /sitemap_index.xml."
+msgstr ""
+
+#: admin/views/sitemaps.php:184
+msgid "Untick a kind of page to leave it out of the sitemap while it can still appear in search. Single pages set to noindex are always left out."
+msgstr ""
+
+#: admin/views/sitemaps.php:188
+msgid "Kinds of pages in the sitemap"
+msgstr ""
+
+#: admin/views/sitemaps.php:207
+msgid "Off by default: these are layouts used inside other pages, not pages of their own."
+msgstr ""
+
+#: admin/views/sitemaps.php:209
+msgid "Nothing to list yet."
+msgstr ""
+
+#: admin/views/sitemaps.php:226
+msgid "Pages per sitemap"
+msgstr ""
+
+#: admin/views/sitemaps.php:227
+msgid "Longer lists are split into post-sitemap2.xml, post-sitemap3.xml and so on. Lower it if a large sitemap is slow to load."
+msgstr ""
+
+#: admin/views/sitemaps.php:231
+msgid "Addresses per sitemap"
+msgstr ""
+
+#. translators: 1: smallest number, 2: largest number.
+#: admin/views/sitemaps.php:236
+#, php-format
+msgid "Between %1$s and %2$s (WordPress's default)."
+msgstr ""
+
+#: admin/views/templates.php:16
+#: includes/class-seoward-settings.php:174
+msgid "Home page"
+msgstr ""
+
+#: admin/views/templates.php:16
+msgid "Used for your front page. A static front page can still override it in the editor."
+msgstr ""
+
+#: admin/views/templates.php:17
+msgid "Content"
+msgstr ""
+
+#: admin/views/templates.php:17
+msgid "Every post, page and custom post type. Anything typed into a page in the editor wins over these."
+msgstr ""
+
+#: admin/views/templates.php:18
+msgid "Archive pages for each taxonomy. Each term can override these on its edit screen."
+msgstr ""
+
+#: admin/views/templates.php:19
+msgid "Post type archives"
+msgstr ""
+
+#: admin/views/templates.php:19
+msgid "Listing pages of custom post types, such as an events calendar or a portfolio."
+msgstr ""
+
+#: admin/views/templates.php:20
+msgid "Other pages"
+msgstr ""
+
+#: admin/views/templates.php:20
+msgid "Author and date archives, search results and the page-not-found page."
+msgstr ""
+
+#: admin/views/templates.php:62
+msgid "The defaults for every page on your site. Set them once here and only write titles by hand where a page needs one."
+msgstr ""
+
+#: admin/views/templates.php:70
+msgid "This screen sets the default title, description and noindex setting for each kind of page on the site. A title or description typed into a single page or term in the editor overrides these."
+msgstr ""
+
+#: admin/views/templates.php:71
+msgid "Each card holds one or more templates. A template has a Title field, a Description field and a noindex checkbox. The page-not-found template has a title only."
+msgstr ""
+
+#: admin/views/templates.php:72
+msgid "Templates use tokens in curly braces, such as {title} {sep} {site}. The full list is in the collapsed \"Tokens you can use\" section at the top of the form. Unknown tokens are dropped, and a separator next to an empty token is removed."
+msgstr ""
+
+#: admin/views/templates.php:73
+msgid "An empty Title goes back to the built-in default, shown as the field placeholder. An empty Description means pages of that kind have no description, so leave {excerpt} in place unless the site owner wants that."
+msgstr ""
+
+#: admin/views/templates.php:74
+msgid "Nothing is saved until the \"Save changes\" button at the bottom is pressed. It saves every card at once and reloads this screen with a \"Settings saved.\" message."
+msgstr ""
+
+#: admin/views/templates.php:75
+msgid "Ticking noindex keeps every page of that kind out of search results. Only change it when the site owner has asked for that."
+msgstr ""
+
+#: admin/views/templates.php:76
+msgid "Search results usually show about 60 characters of a title and about 150 of a description."
+msgstr ""
+
+#: admin/views/templates.php:77
+msgid "Each post type also has a Schema type: what its pages are about in structured data (Blog post, Product, Service, FAQ page...). Pages can override it in the editor."
+msgstr ""
+
+#: admin/views/templates.php:101
+msgid "Tokens you can use"
+msgstr ""
+
+#: admin/views/templates.php:107
+msgid "Tokens with nothing to show are left out, along with any separator next to them. Clear a title to go back to the default."
+msgstr ""
+
+#: admin/views/templates.php:132
+msgid "Laid out by Bricks template:"
+msgstr ""
+
+#: admin/views/templates.php:141
+msgid "(its design; the title and description below still come from SEOWard)."
+msgstr ""
+
+#: admin/views/templates.php:155
+msgid "Keep these pages out of search results (noindex)"
+msgstr ""
+
+#: admin/views/templates.php:162
+msgid "Example search result"
+msgstr ""
+
+#. translators: %s: name of a page, post or term.
+#: admin/views/templates.php:166
+#, php-format
+msgid "In search results, for example \"%s\":"
+msgstr ""
+
+#: admin/views/templates.php:172
+msgid "(no description: search engines pick text from the page)"
+msgstr ""
+
+#: admin/views/templates.php:178
+msgid "Schema type"
+msgstr ""
+
+#: admin/views/templates.php:184
+msgid "What these pages are about, for structured data. Each page can choose its own in the editor."
+msgstr ""
+
+#: admin/views/templates.php:194
+msgid "Examples update after saving."
+msgstr ""
+
+#: admin/views/_helpers.php:37
+msgid "by OmnisWP"
+msgstr ""
+
+#: admin/views/_helpers.php:63
+msgid "Search engines are blocked on this site: every page says noindex."
+msgstr ""
+
+#: admin/views/_helpers.php:64
+msgid "That comes from WordPress's \"Discourage search engines from indexing this site\" (Settings, Reading), not from SEOWard, and WordPress hides the sitemap while it is on. Everything else SEOWard prints is exactly what the live site will print. Untick it when the site launches."
+msgstr ""
+
+#: admin/views/_helpers.php:66
+#: includes/class-seoward-site-checks.php:50
+msgid "Reading settings"
+msgstr ""
+
+#. translators: %s: name of another SEO plugin, e.g. Yoast SEO.
+#: admin/views/_helpers.php:97
+#, php-format
+msgid "%s is active, so SEOWard is not printing anything on your pages. You can prepare titles and descriptions now, then deactivate it (or turn on output under Settings) when you are ready to switch."
+msgstr ""
+
+#. translators: %s: name of another SEO plugin, e.g. Yoast SEO.
+#: admin/views/_helpers.php:100
+#, php-format
+msgid "%s is active and SEOWard output is turned on, so pages may carry two sets of titles and descriptions. Deactivate one of them."
+msgstr ""
+
+#: includes/class-seoward-abilities.php:57
+msgid "SEOWard SEO"
+msgstr ""
+
+#: includes/class-seoward-abilities.php:58
+msgid "Search titles, descriptions, robots, canonicals and schema for this site."
+msgstr ""
+
+#: includes/class-seoward-abilities.php:166
+msgid "SEOWard overview"
+msgstr ""
+
+#: includes/class-seoward-abilities.php:174
+msgid "List pages with their SEO"
+msgstr ""
+
+#: includes/class-seoward-abilities.php:218
+msgid "Get one page's SEO"
+msgstr ""
+
+#: includes/class-seoward-abilities.php:239
+msgid "Preview SEO changes"
+msgstr ""
+
+#: includes/class-seoward-abilities.php:250
+msgid "Update one page's SEO"
+msgstr ""
+
+#: includes/class-seoward-abilities.php:267
+msgid "Update SEO on many pages"
+msgstr ""
+
+#: includes/class-seoward-abilities.php:289
+msgid "Get title and description templates"
+msgstr ""
+
+#: includes/class-seoward-abilities.php:297
+msgid "Update templates"
+msgstr ""
+
+#: includes/class-seoward-abilities.php:326
+msgid "List per-page schema types"
+msgstr ""
+
+#: includes/class-seoward-abilities.php:334
+msgid "Get site-wide schema"
+msgstr ""
+
+#: includes/class-seoward-abilities.php:342
+msgid "Update site-wide schema"
+msgstr ""
+
+#: includes/class-seoward-abilities.php:457
+msgid "List images and their alt text"
+msgstr ""
+
+#: includes/class-seoward-abilities.php:487
+msgid "Update image alt text"
+msgstr ""
+
+#: includes/class-seoward-abilities.php:523
+msgid "List redirects"
+msgstr ""
+
+#: includes/class-seoward-abilities.php:557
+msgid "Update redirects"
+msgstr ""
+
+#: includes/class-seoward-abilities.php:642
+msgid "Update the site title and tagline"
+msgstr ""
+
+#: includes/class-seoward-abilities.php:662
+msgid "Update SEOWard settings"
+msgstr ""
+
+#: includes/class-seoward-abilities.php:773
+msgid "Import SEO from another plugin"
+msgstr ""
+
+#: includes/class-seoward-abilities.php:833
+msgid "Run the site checks"
+msgstr ""
+
+#: includes/class-seoward-abilities.php:868
+msgid "Get the settings blueprint"
+msgstr ""
+
+#: includes/class-seoward-abilities.php:880
+msgid "Apply a settings blueprint"
+msgstr ""
+
+#. translators: %d: number of pages.
+#: includes/class-seoward-agents.php:166
+#, php-format
+msgid "%d page"
+msgid_plural "%d pages"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-seoward-blueprint.php:80
+msgid "That file is too large to be a SEOWard blueprint."
+msgstr ""
+
+#: includes/class-seoward-blueprint.php:84
+msgid "That file is not a SEOWard blueprint. Download one from SEOWard > Import on the site you want to copy."
+msgstr ""
+
+#: includes/class-seoward-blueprint.php:191
+msgid "Title and description templates"
+msgstr ""
+
+#: includes/class-seoward-blueprint.php:193
+msgid "llms.txt choices"
+msgstr ""
+
+#: includes/class-seoward-blueprint.php:194
+msgid "Image alt text options"
+msgstr ""
+
+#: includes/class-seoward-blueprint.php:195
+msgid "Social sharing options"
+msgstr ""
+
+#: includes/class-seoward-blueprint.php:196
+msgid "robots.txt rules"
+msgstr ""
+
+#: includes/class-seoward-blueprint.php:197
+msgid "AI crawler rules"
+msgstr ""
+
+#: includes/class-seoward-blueprint.php:199
+msgid "Redirects when addresses change"
+msgstr ""
+
+#: includes/class-seoward-breadcrumbs.php:41
+#: admin/assets/breadcrumbs-block.js:14
+msgid "SEOWard Breadcrumbs"
+msgstr ""
+
+#: includes/class-seoward-breadcrumbs.php:42
+msgid "The trail from the home page to this page, the same one search engines get as structured data."
+msgstr ""
+
+#: includes/class-seoward-breadcrumbs.php:127
+msgid "Add us to your favorites on Google"
+msgstr ""
+
+#: includes/class-seoward-breadcrumbs.php:168
+msgid "Breadcrumb"
+msgstr ""
+
+#: includes/class-seoward-crawl.php:83
+msgid "Block AI training"
+msgstr ""
+
+#: includes/class-seoward-crawl.php:84
+msgid "Crawlers that collect pages to train AI models. Blocking them does not change search rankings. Google-Extended and Applebot-Extended are not separate crawlers: they tell Google and Apple not to use pages for AI training, and Google still uses pages for AI Overviews (use Search Console > Settings to opt out of those)."
+msgstr ""
+
+#: includes/class-seoward-crawl.php:97
+msgid "Block AI search"
+msgstr ""
+
+#: includes/class-seoward-crawl.php:98
+msgid "Crawlers behind AI search and answers that link to their sources, such as ChatGPT search and Perplexity. Blocking them means the site is not cited there."
+msgstr ""
+
+#: includes/class-seoward-crawl.php:107
+msgid "Block AI assistants fetching a page for a user"
+msgstr ""
+
+#: includes/class-seoward-crawl.php:108
+msgid "An assistant opening a page because someone asked it to, as a browser would. Some of these companies say robots.txt may not apply to such visits."
+msgstr ""
+
+#: includes/class-seoward-crawl.php:327
+msgid "IndexNow is off, search engines are discouraged, or another SEO plugin is in charge."
+msgstr ""
+
+#: includes/class-seoward-crawl.php:339
+msgid "There are no pages to submit."
+msgstr ""
+
+#: includes/class-seoward-crawl.php:375
+msgid "IndexNow could not read the key file yet. Check that the key address opens, then try again."
+msgstr ""
+
+#: includes/class-seoward-crawl.php:377
+msgid "IndexNow refused the addresses (they must be on this site's domain)."
+msgstr ""
+
+#: includes/class-seoward-crawl.php:379
+msgid "Too many submissions: IndexNow asks to wait before sending again."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-seoward-crawl.php:382
+#, php-format
+msgid "IndexNow answered with code %d."
+msgstr ""
+
+#: includes/class-seoward-head.php:148
+msgid "Google Search Console"
+msgstr ""
+
+#: includes/class-seoward-head.php:149
+msgid "Bing Webmaster Tools"
+msgstr ""
+
+#: includes/class-seoward-head.php:150
+msgid "Yandex Webmaster"
+msgstr ""
+
+#: includes/class-seoward-head.php:151
+msgid "Baidu Webmaster Tools"
+msgstr ""
+
+#: includes/class-seoward-head.php:152
+msgid "Pinterest"
+msgstr ""
+
+#: includes/class-seoward-import.php:85
+msgid "Robots settings SEOWard has no rule for"
+msgstr ""
+
+#: includes/class-seoward-import.php:86
+msgid "Schema SEOWard has no type for, or built with the other plugin's schema builder (Rank Math's is imported)"
+msgstr ""
+
+#: includes/class-seoward-import.php:87
+msgid "Share images taken from the content or a custom field"
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-seoward-import.php:776
+#, php-format
+msgid "The page answered %d."
+msgstr ""
+
+#: includes/class-seoward-import.php:1066
+msgid "SEOWard does not offer this separator, so it cannot be imported."
+msgstr ""
+
+#: includes/class-seoward-import.php:1071
+msgid "title"
+msgstr ""
+
+#: includes/class-seoward-import.php:1072
+msgid "description"
+msgstr ""
+
+#: includes/class-seoward-import.php:1073
+msgid "search engines"
+msgstr ""
+
+#. translators: %s: list of variables.
+#: includes/class-seoward-import.php:1087
+#, php-format
+msgid "Not carried over (SEOWard has no token for them): %s"
+msgstr ""
+
+#: includes/class-seoward-import.php:1101
+msgid "Who runs the site"
+msgstr ""
+
+#: includes/class-seoward-import.php:1102
+msgid "Business type"
+msgstr ""
+
+#: includes/class-seoward-import.php:1104
+msgid "Logo"
+msgstr ""
+
+#: includes/class-seoward-import.php:1114
+msgid "Social profiles"
+msgstr ""
+
+#: includes/class-seoward-import.php:1122
+msgid "Default share image"
+msgstr ""
+
+#: includes/class-seoward-import.php:1132
+#: admin/assets/editor.js:230
+msgid "Keep out of search results"
+msgstr ""
+
+#: includes/class-seoward-inspect.php:44
+msgid "That item has no address on the site."
+msgstr ""
+
+#: includes/class-seoward-inspect.php:47
+#: includes/class-seoward-inspect.php:69
+msgid "Only published pages can be inspected: visitors cannot see this one yet."
+msgstr ""
+
+#: includes/class-seoward-inspect.php:56
+msgid "Give an address on this site, or a post or term ID."
+msgstr ""
+
+#: includes/class-seoward-inspect.php:63
+msgid "Only addresses on this site can be inspected."
+msgstr ""
+
+#: includes/class-seoward-inspect.php:126
+msgid "The page took too long to answer."
+msgstr ""
+
+#. translators: %s: address.
+#: includes/class-seoward-inspect.php:130
+#, php-format
+msgid "The page redirects off this site, to %s."
+msgstr ""
+
+#. translators: %s: error message.
+#: includes/class-seoward-inspect.php:146
+#, php-format
+msgid "This server could not fetch its own page (%s). Tools > Site Health shows the same problem as a failed loopback request."
+msgstr ""
+
+#: includes/class-seoward-inspect.php:159
+msgid "The site asks for a password, as many staging sites do, so the page could not be read."
+msgstr ""
+
+#: includes/class-seoward-inspect.php:174
+msgid "The page redirects too many times."
+msgstr ""
+
+#: includes/class-seoward-inspect.php:377
+msgid "Another inspection is still running. Try again in a moment."
+msgstr ""
+
+#: includes/class-seoward-inspect.php:556
+msgid "Pages that do not answer 200 (OK)"
+msgstr ""
+
+#: includes/class-seoward-inspect.php:557
+msgid "Pages reached through a redirect"
+msgstr ""
+
+#: includes/class-seoward-inspect.php:558
+msgid "Pages with no title tag, or more than one"
+msgstr ""
+
+#: includes/class-seoward-inspect.php:559
+msgid "Pages whose title is not SEOWard's"
+msgstr ""
+
+#: includes/class-seoward-inspect.php:560
+msgid "Pages with more than one meta description"
+msgstr ""
+
+#: includes/class-seoward-inspect.php:561
+msgid "Pages where SEOWard's description did not arrive"
+msgstr ""
+
+#: includes/class-seoward-inspect.php:562
+msgid "Pages whose description is not SEOWard's"
+msgstr ""
+
+#: includes/class-seoward-inspect.php:563
+msgid "Pages with more than one canonical address"
+msgstr ""
+
+#: includes/class-seoward-inspect.php:564
+msgid "Pages whose canonical address is on another site"
+msgstr ""
+
+#: includes/class-seoward-inspect.php:565
+msgid "Pages whose canonical address is not SEOWard's"
+msgstr ""
+
+#: includes/class-seoward-inspect.php:566
+msgid "Pages kept out of search by something other than SEOWard"
+msgstr ""
+
+#: includes/class-seoward-inspect.php:567
+msgid "Pages without a main heading (H1)"
+msgstr ""
+
+#: includes/class-seoward-inspect.php:568
+msgid "Pages with images that have no alt text"
+msgstr ""
+
+#: includes/class-seoward-inspect.php:569
+msgid "Pages with structured data that does not parse"
+msgstr ""
+
+#: includes/class-seoward-inspect.php:570
+msgid "Pages with structured data printed twice"
+msgstr ""
+
+#: includes/class-seoward-inspect.php:571
+msgid "Pages without SEOWard's structured data"
+msgstr ""
+
+#: includes/class-seoward-inspect.php:572
+msgid "Pages with incomplete sharing tags"
+msgstr ""
+
+#: includes/class-seoward-inspect.php:573
+msgid "Pages loading files over http://"
+msgstr ""
+
+#: includes/class-seoward-inspect.php:574
+msgid "Pages with http:// links to this site"
+msgstr ""
+
+#: includes/class-seoward-inspect.php:575
+msgid "Pages that do not say their language"
+msgstr ""
+
+#: includes/class-seoward-inspect.php:576
+msgid "Pages in another language than the site's"
+msgstr ""
+
+#: includes/class-seoward-items.php:421
+msgid "In the search title."
+msgstr ""
+
+#: includes/class-seoward-items.php:421
+msgid "Not in the search title."
+msgstr ""
+
+#: includes/class-seoward-items.php:422
+msgid "Near the start of the title."
+msgstr ""
+
+#: includes/class-seoward-items.php:422
+msgid "Not in the first half of the title, where it is sure to show."
+msgstr ""
+
+#: includes/class-seoward-items.php:423
+msgid "In the meta description."
+msgstr ""
+
+#: includes/class-seoward-items.php:423
+msgid "Not in the meta description."
+msgstr ""
+
+#: includes/class-seoward-items.php:424
+msgid "In a heading on the page."
+msgstr ""
+
+#: includes/class-seoward-items.php:424
+msgid "Not in any heading on the page (headings from Bricks templates are not checked)."
+msgstr ""
+
+#: includes/class-seoward-items.php:425
+msgid "In the page address."
+msgstr ""
+
+#: includes/class-seoward-items.php:425
+msgid "Not in the page address (change it only before launch: old links break)."
+msgstr ""
+
+#: includes/class-seoward-items.php:426
+msgid "In the opening text."
+msgstr ""
+
+#: includes/class-seoward-items.php:426
+msgid "Not in the first paragraph or so of the page text."
+msgstr ""
+
+#: includes/class-seoward-llms.php:222
+msgid "Sitemap"
+msgstr ""
+
+#: includes/class-seoward-llms.php:222
+msgid "XML sitemap"
+msgstr ""
+
+#: includes/class-seoward-llms.php:222
+msgid "every page search engines may index"
+msgstr ""
+
+#: includes/class-seoward-redirects.php:394
+msgid "The type must be 301, 302, 307, 410 or 451."
+msgstr ""
+
+#: includes/class-seoward-redirects.php:398
+msgid "The pattern cannot contain double quotes, HTML or named groups: use < and > only in (?<= (?<! and (?>, and $1, $2 in the new address."
+msgstr ""
+
+#: includes/class-seoward-redirects.php:401
+msgid "The pattern is not a valid regular expression."
+msgstr ""
+
+#: includes/class-seoward-redirects.php:406
+msgid "The old address must be a path on this site, such as /old-page."
+msgstr ""
+
+#: includes/class-seoward-redirects.php:409
+msgid "The home page cannot be redirected here: every visitor would be sent away."
+msgstr ""
+
+#: includes/class-seoward-redirects.php:415
+msgid "The page the redirect points to is not published."
+msgstr ""
+
+#: includes/class-seoward-redirects.php:422
+msgid "The new address must be a full address (https://...) or a path on this site (/new-page)."
+msgstr ""
+
+#: includes/class-seoward-redirects.php:426
+msgid "The new address is the same as the old one."
+msgstr ""
+
+#: includes/class-seoward-redirects.php:583
+msgid "The page it points to is no longer published, so this redirect is skipped."
+msgstr ""
+
+#: includes/class-seoward-resolver.php:379
+msgid "Title of the post, page or term"
+msgstr ""
+
+#: includes/class-seoward-resolver.php:380
+msgid "Site title"
+msgstr ""
+
+#: includes/class-seoward-resolver.php:381
+msgid "Site tagline"
+msgstr ""
+
+#: includes/class-seoward-resolver.php:382
+msgid "The separator chosen in Settings"
+msgstr ""
+
+#: includes/class-seoward-resolver.php:383
+msgid "Excerpt, or the start of the content"
+msgstr ""
+
+#: includes/class-seoward-resolver.php:384
+msgid "\"Page 2 of 5\" past the first page, otherwise nothing"
+msgstr ""
+
+#: includes/class-seoward-resolver.php:385
+msgid "First category of a post"
+msgstr ""
+
+#: includes/class-seoward-resolver.php:386
+msgid "Category, tag or term name"
+msgstr ""
+
+#: includes/class-seoward-resolver.php:387
+msgid "Term description"
+msgstr ""
+
+#: includes/class-seoward-resolver.php:388
+msgid "Archive name, without \"Category:\" style prefixes"
+msgstr ""
+
+#: includes/class-seoward-resolver.php:389
+#: includes/class-seoward-schema-types.php:51
+msgid "Author name"
+msgstr ""
+
+#: includes/class-seoward-resolver.php:390
+msgid "Author biographical info"
+msgstr ""
+
+#: includes/class-seoward-resolver.php:391
+msgid "Post type name, such as \"Event\""
+msgstr ""
+
+#: includes/class-seoward-resolver.php:392
+msgid "Publish date"
+msgstr ""
+
+#: includes/class-seoward-resolver.php:393
+msgid "Last updated date"
+msgstr ""
+
+#: includes/class-seoward-resolver.php:394
+msgid "Current year"
+msgstr ""
+
+#: includes/class-seoward-resolver.php:395
+msgid "What the visitor searched for"
+msgstr ""
+
+#: includes/class-seoward-resolver.php:396
+msgid "A custom field (ACF or post meta) by name"
+msgstr ""
+
+#. translators: 1: current page number, 2: number of pages.
+#: includes/class-seoward-resolver.php:483
+#, php-format
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+#. translators: %d: current page number.
+#: includes/class-seoward-resolver.php:486
+#, php-format
+msgid "Page %d"
+msgstr ""
+
+#: includes/class-seoward-resolver.php:502
+msgctxt "monthly archives date format"
+msgid "F Y"
+msgstr ""
+
+#: includes/class-seoward-resolver.php:504
+msgctxt "yearly archives date format"
+msgid "Y"
+msgstr ""
+
+#: includes/class-seoward-rest.php:205
+msgid "This site has no AI provider set up that writes text (Settings, Connectors)."
+msgstr ""
+
+#: includes/class-seoward-rest.php:209
+msgid "That page does not exist."
+msgstr ""
+
+#: includes/class-seoward-rest.php:219
+msgid "The page needs more text before a suggestion makes sense."
+msgstr ""
+
+#: includes/class-seoward-rest.php:252
+msgid "That post no longer exists."
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:50
+msgid "Headline"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:50
+msgid "Up to 110 characters."
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:51
+msgid "Leave as {author} for the post's author."
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:54
+msgid "Software name"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:56
+#: includes/class-seoward-schema-types.php:120
+msgid "Category"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:61
+msgid "Business"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:62
+msgid "Developer tools"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:63
+msgid "Design"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:64
+msgid "Education"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:65
+msgid "Finance"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:66
+msgid "Health"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:67
+msgid "Lifestyle"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:68
+msgid "Multimedia"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:69
+msgid "Reference"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:70
+msgid "Security"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:71
+msgid "Travel and transport"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:72
+msgid "Utilities"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:73
+msgid "Communication"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:74
+msgid "Game"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:77
+msgid "Runs on"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:77
+msgid "Such as \"Windows, macOS\" or \"Web browser\"."
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:78
+msgid "Main features"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:78
+#: includes/class-seoward-schema-types.php:146
+#: includes/class-seoward-schema-types.php:147
+msgid "One per line."
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:79
+#: includes/class-seoward-schema-types.php:122
+msgid "Price"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:79
+msgid "0 when free. Leave empty for \"contact us\" pricing: the schema still describes the software, but Google shows no software rich result without a price and ratings."
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:80
+#: includes/class-seoward-schema-types.php:123
+#: includes/class-seoward-schema-types.php:183
+msgid "Currency"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:80
+msgid "Three letters, such as USD."
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:87
+msgid "Two letters, such as NZ."
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:91
+msgid "Web page"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:92
+msgid "About page"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:93
+msgid "Contact page"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:94
+msgid "Collection or listing page"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:96
+msgid "FAQ page"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:99
+msgid "Questions and answers"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:99
+msgid "Only questions and answers that are visible on the page."
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:102
+msgid "Article"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:103
+msgid "Blog post"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:104
+msgid "News article"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:106
+msgid "Service"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:109
+msgid "Service name"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:110
+msgid "Type of service"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:110
+msgid "Such as \"Roof repairs\"."
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:111
+msgid "Separate places with commas. Empty uses the site-wide areas."
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:115
+msgid "Product"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:118
+msgid "Product name"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:119
+msgid "Brand"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:119
+msgid "Empty uses the publisher's name."
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:120
+msgid "Such as \"Transit software\"."
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:121
+msgid "SKU"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:122
+msgid "Numbers only, such as 24.50. Leave empty when the page shows no price (quote-only products): the schema still describes the product, but Google shows product rich results only with a price or reviews."
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:123
+#: includes/class-seoward-schema-types.php:183
+msgid "Three letters, such as NZD."
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:125
+msgid "Availability"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:130
+msgid "In stock"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:131
+msgid "Out of stock"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:132
+msgid "Pre-order"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:137
+msgid "Software"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:138
+msgid "Web app (runs in the browser)"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:140
+msgid "How-to guide"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:143
+msgid "Guide title"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:144
+msgid "Steps"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:144
+msgid "One step per line, in order, as written on the page."
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:145
+msgid "Time needed, in minutes"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:146
+msgid "Things needed"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:147
+msgid "Tools needed"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:151
+msgid "Video"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:154
+msgid "Video title"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:155
+msgid "Video address"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:155
+msgid "The YouTube or Vimeo link of the video on this page, or the address of the video file."
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:156
+msgid "First published"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:156
+msgid "When the video itself went online. Google needs it to show the video in results."
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:157
+msgid "Thumbnail image"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:157
+msgid "Leave empty to use the YouTube thumbnail, else the featured image."
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:158
+msgid "Length, in seconds"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:162
+msgid "Event"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:165
+msgid "Event name"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:166
+msgid "Starts"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:167
+msgid "Ends"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:169
+msgid "Where"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:174
+msgid "In person"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:175
+msgid "Online"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:176
+msgid "In person and online"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:179
+msgid "Venue name"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:180
+msgid "Venue address"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:180
+msgid "One line, such as 1 Queen St, Auckland."
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:181
+msgid "Online event link"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:182
+msgid "Ticket price"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:182
+msgid "0 for free events."
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:184
+msgid "Tickets link"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:197
+msgid "Business location"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:201
+msgid "Location name"
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:204
+msgid "One line each, such as Mo-Fr 08:00-17:00."
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:216
+msgid "Google shows no special search result for this type. It still tells search engines and AI assistants what the page is."
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:222
+msgid "Google stopped showing FAQ results in May 2026. Bing and AI assistants still read the questions and answers."
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:223
+#: includes/class-seoward-schema-types.php:224
+#: includes/class-seoward-schema-types.php:225
+msgid "Google uses it for the headline, image and dates of articles."
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:227
+msgid "Google can show price and availability, but only when a price (or real reviews) is given."
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:228
+#: includes/class-seoward-schema-types.php:229
+msgid "Google shows a software result only with a price and real ratings."
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:230
+msgid "Google stopped showing how-to results in 2023. Other search engines and AI assistants still read the steps."
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:231
+msgid "Google can show the video in results when it has a title, a thumbnail and the date it was published, and the video is what the page is about."
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:232
+msgid "Google can list the event with its date and place."
+msgstr ""
+
+#: includes/class-seoward-schema-types.php:234
+msgid "Google uses it for business details such as address and opening hours."
+msgstr ""
+
+#. translators: %s: what the visitor searched for.
+#: includes/class-seoward-schema.php:871
+#, php-format
+msgid "Search results for \"%s\""
+msgstr ""
+
+#: includes/class-seoward-schema.php:1058
+#: admin/assets/breadcrumbs-block.js:17
+msgid "Home"
+msgstr ""
+
+#. translators: {search} is replaced with what the visitor searched for. Keep the braces.
+#: includes/class-seoward-settings.php:142
+msgid "You searched for {search}"
+msgstr ""
+
+#: includes/class-seoward-settings.php:146
+msgid "Page not found"
+msgstr ""
+
+#. translators: %s: post type name, plural.
+#: includes/class-seoward-settings.php:183
+#, php-format
+msgid "%s archive"
+msgstr ""
+
+#: includes/class-seoward-settings.php:190
+#: includes/class-seoward-sitemaps.php:154
+msgid "Author archives"
+msgstr ""
+
+#: includes/class-seoward-settings.php:191
+msgid "Date archives"
+msgstr ""
+
+#: includes/class-seoward-settings.php:192
+msgid "Search results"
+msgstr ""
+
+#: includes/class-seoward-settings.php:193
+msgid "Page not found (404)"
+msgstr ""
+
+#: includes/class-seoward-site-checks.php:50
+msgid "Search engines are asked to stay away"
+msgstr ""
+
+#: includes/class-seoward-site-checks.php:50
+msgid "\"Discourage search engines\" is on (Settings, Reading). Right for staging; turn it off at launch or the site stays out of search."
+msgstr ""
+
+#. translators: %s: plugin name.
+#: includes/class-seoward-site-checks.php:55
+#, php-format
+msgid "%s is active, so SEOWard prints nothing"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: includes/class-seoward-site-checks.php:55
+msgid "Import its data, then deactivate it to switch over."
+msgstr ""
+
+#: includes/class-seoward-site-checks.php:58
+msgid "The theme writes its own title tag"
+msgstr ""
+
+#: includes/class-seoward-site-checks.php:58
+msgid "SEOWard's titles only reach themes that declare \"title-tag\" support. Ask the theme author, or use a theme that does."
+msgstr ""
+
+#: includes/class-seoward-site-checks.php:61
+msgid "A real robots.txt file hides SEOWard's rules"
+msgstr ""
+
+#: includes/class-seoward-site-checks.php:61
+msgid "The web server sends the file in the site root, so the sitemap line, AI crawler rules and your own rules never appear. Remove the file to use them."
+msgstr ""
+
+#. translators: %s: number of pages.
+#: includes/class-seoward-site-checks.php:74
+#, php-format
+msgid "%s page has no description"
+msgid_plural "%s pages have no description"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of pages.
+#: includes/class-seoward-site-checks.php:78
+#, php-format
+msgid "%s page shares its title with another page"
+msgid_plural "%s pages share a title with another page"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of pages.
+#: includes/class-seoward-site-checks.php:82
+#, php-format
+msgid "%s page shares its description with another page"
+msgid_plural "%s pages share a description with another page"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of titles.
+#: includes/class-seoward-site-checks.php:86
+#, php-format
+msgid "%s title is longer than about 60 characters"
+msgid_plural "%s titles are longer than about 60 characters"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of descriptions.
+#: includes/class-seoward-site-checks.php:90
+#, php-format
+msgid "%s description is longer than about 160 characters"
+msgid_plural "%s descriptions are longer than about 160 characters"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of pages.
+#: includes/class-seoward-site-checks.php:94
+#, php-format
+msgid "%s page still holds placeholder text (lorem ipsum)"
+msgid_plural "%s pages still hold placeholder text (lorem ipsum)"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: page titles.
+#: includes/class-seoward-site-checks.php:103
+#, php-format
+msgid "%s page in a menu is kept out of search"
+msgid_plural "%s pages in menus are kept out of search"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: page titles.
+#: includes/class-seoward-site-checks.php:103
+msgid "Pages people are sent to from the menu are usually ones search engines should list too. Check they are meant to be noindex."
+msgstr ""
+
+#. translators: %s: page titles.
+#: includes/class-seoward-site-checks.php:109
+#, php-format
+msgid "%s page names another site as its original"
+msgid_plural "%s pages name another site as their original"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: page titles.
+#: includes/class-seoward-site-checks.php:109
+msgid "A canonical URL on another domain tells search engines to list that site instead. Right for copied articles, wrong after a domain move."
+msgstr ""
+
+#. translators: %s: number of images.
+#: includes/class-seoward-site-checks.php:116
+#, php-format
+msgid "%s image has no alt text"
+msgid_plural "%s images have no alt text"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of images.
+#: includes/class-seoward-site-checks.php:116
+msgid "Screen readers and image search rely on it. Decorative images can be marked as such instead."
+msgstr ""
+
+#: includes/class-seoward-site-checks.php:119
+msgid "Sharing picture"
+msgstr ""
+
+#: includes/class-seoward-site-checks.php:127
+msgid "No logo in the schema"
+msgstr ""
+
+#: includes/class-seoward-site-checks.php:130
+msgid "The local business has no full address"
+msgstr ""
+
+#: includes/class-seoward-site-checks.php:130
+msgid "Search engines need the street and town to place a local business."
+msgstr ""
+
+#. translators: %s: how long ago.
+#: includes/class-seoward-site-checks.php:145
+msgid "Another plugin or the theme prints schema too"
+msgstr ""
+
+#. translators: %s: how long ago.
+#: includes/class-seoward-site-checks.php:145
+#, php-format
+msgid "Found %s ago, outside SEOWard's graph:"
+msgstr ""
+
+#. translators: %s: how long ago.
+#: includes/class-seoward-site-checks.php:145
+msgid "Two descriptions of the same business or page confuse search engines. Turn off the other one, or add its details to SEOWard's schema instead."
+msgstr ""
+
+#. translators: 1: kind of problem, 2: number of pages.
+#: includes/class-seoward-site-checks.php:155
+#, php-format
+msgid "%1$s: %2$d"
+msgstr ""
+
+#. translators: 1: kind of problem, 2: number of pages.
+#: includes/class-seoward-site-checks.php:155
+msgid "Found by \"Check every page\". Inspect one of them below to see the detail."
+msgstr ""
+
+#. translators: 1: kind of problem, 2: number of pages.
+#: includes/class-seoward-site-checks.php:155
+msgid "Show the pages"
+msgstr ""
+
+#. translators: %s: post type name, e.g. Templates.
+#: includes/class-seoward-sitemaps.php:158
+#, php-format
+msgid "%s (page builder)"
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/inspect/class-seoward-inspect-rules.php:48
+#, php-format
+msgid "The page answers %d"
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/inspect/class-seoward-inspect-rules.php:48
+msgid "Search engines drop pages that are not found."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/inspect/class-seoward-inspect-rules.php:48
+msgid "Search engines only list pages that answer 200 (OK)."
+msgstr ""
+
+#. translators: %d: number of redirects.
+#: includes/inspect/class-seoward-inspect-rules.php:54
+#, php-format
+msgid "Reached through %d redirect"
+msgid_plural "Reached through %d redirects"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of redirects.
+#: includes/inspect/class-seoward-inspect-rules.php:54
+msgid "Links and the sitemap should point at the final address:"
+msgstr ""
+
+#: includes/inspect/class-seoward-inspect-rules.php:60
+msgid "Another SEO plugin prints this page's tags"
+msgstr ""
+
+#: includes/inspect/class-seoward-inspect-rules.php:60
+msgid "SEOWard stands by while it is active, so its own values are not compared."
+msgstr ""
+
+#. translators: %d: number of title tags.
+#: includes/inspect/class-seoward-inspect-rules.php:68
+msgid "The page has no title tag"
+msgstr ""
+
+#. translators: %d: number of title tags.
+#: includes/inspect/class-seoward-inspect-rules.php:68
+#, php-format
+msgid "The page has %d title tags"
+msgstr ""
+
+#. translators: %d: number of title tags.
+#: includes/inspect/class-seoward-inspect-rules.php:68
+msgid "Search engines pick one. The theme probably writes its own title tag as well as WordPress's, or another plugin adds one."
+msgstr ""
+
+#. translators: %d: number of title tags.
+#: includes/inspect/class-seoward-inspect-rules.php:68
+msgid "The theme may not declare title-tag support."
+msgstr ""
+
+#: includes/inspect/class-seoward-inspect-rules.php:70
+msgid "The title search engines get is not SEOWard's"
+msgstr ""
+
+#. translators: 1: title received, 2: title SEOWard prints.
+#: includes/inspect/class-seoward-inspect-rules.php:70
+#, php-format
+msgid "Received \"%1$s\", SEOWard prints \"%2$s\". A page cache may hold an older copy: inspect again past the cache. If it still differs, the theme or another plugin writes its own."
+msgstr ""
+
+#. translators: %d: number of meta descriptions.
+#: includes/inspect/class-seoward-inspect-rules.php:77
+#, php-format
+msgid "The page has %d meta descriptions"
+msgstr ""
+
+#. translators: %d: number of meta descriptions.
+#: includes/inspect/class-seoward-inspect-rules.php:77
+msgid "Usually the theme or another plugin prints one too. Search engines may use either."
+msgstr ""
+
+#: includes/inspect/class-seoward-inspect-rules.php:80
+msgid "No meta description reached the page"
+msgstr ""
+
+#: includes/inspect/class-seoward-inspect-rules.php:80
+msgid "SEOWard has one for it. A page cache may hold an older copy, or the theme leaves out wp_head()."
+msgstr ""
+
+#: includes/inspect/class-seoward-inspect-rules.php:82
+msgid "The description search engines get is not SEOWard's"
+msgstr ""
+
+#. translators: %s: description received.
+#: includes/inspect/class-seoward-inspect-rules.php:82
+#, php-format
+msgid "Received \"%s\". A page cache may hold an older copy: inspect again past the cache."
+msgstr ""
+
+#: includes/inspect/class-seoward-inspect-rules.php:90
+msgid "More than one canonical address"
+msgstr ""
+
+#: includes/inspect/class-seoward-inspect-rules.php:94
+msgid "The canonical address is on another site"
+msgstr ""
+
+#. translators: %s: canonical address.
+#: includes/inspect/class-seoward-inspect-rules.php:94
+#, php-format
+msgid "%s: search engines will list that site instead of this page."
+msgstr ""
+
+#: includes/inspect/class-seoward-inspect-rules.php:96
+msgid "The canonical address is not SEOWard's"
+msgstr ""
+
+#. translators: 1: canonical received, 2: canonical SEOWard prints.
+#: includes/inspect/class-seoward-inspect-rules.php:96
+#, php-format
+msgid "Received %1$s, SEOWard prints %2$s."
+msgstr ""
+
+#: includes/inspect/class-seoward-inspect-rules.php:104
+msgid "Search engines are discouraged on this site"
+msgstr ""
+
+#: includes/inspect/class-seoward-inspect-rules.php:104
+msgid "WordPress adds noindex to every page until \"Discourage search engines\" is unticked (Settings, Reading)."
+msgstr ""
+
+#: includes/inspect/class-seoward-inspect-rules.php:106
+msgid "Kept out of search by something other than SEOWard"
+msgstr ""
+
+#. translators: %s: robots rules received.
+#: includes/inspect/class-seoward-inspect-rules.php:106
+#, php-format
+msgid "The page says noindex (%s) although SEOWard lists it. Look for a robots header from the server or another plugin."
+msgstr ""
+
+#: includes/inspect/class-seoward-inspect-rules.php:112
+msgid "No main heading (H1)"
+msgstr ""
+
+#: includes/inspect/class-seoward-inspect-rules.php:112
+msgid "A visible main heading tells readers and search engines what the page is about."
+msgstr ""
+
+#. translators: %d: number of images.
+#: includes/inspect/class-seoward-inspect-rules.php:119
+#, php-format
+msgid "%d image without alt text"
+msgid_plural "%d images without alt text"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of images.
+#: includes/inspect/class-seoward-inspect-rules.php:119
+msgid "Add alt text in the media library (SEOWard > Image alt), or mark decorative images as decorative."
+msgstr ""
+
+#: includes/inspect/class-seoward-inspect-rules.php:127
+msgid "Structured data that does not parse"
+msgstr ""
+
+#: includes/inspect/class-seoward-inspect-rules.php:127
+msgid "A JSON-LD block on the page is not valid JSON, so search engines ignore all of it."
+msgstr ""
+
+#: includes/inspect/class-seoward-inspect-rules.php:142
+msgid "Structured data printed twice"
+msgstr ""
+
+#. translators: %s: schema types.
+#: includes/inspect/class-seoward-inspect-rules.php:142
+#, php-format
+msgid "%s also come from the theme or another plugin, next to SEOWard's."
+msgstr ""
+
+#: includes/inspect/class-seoward-inspect-rules.php:145
+msgid "SEOWard's structured data is not on the page"
+msgstr ""
+
+#: includes/inspect/class-seoward-inspect-rules.php:145
+msgid "A page cache may hold an older copy, or the theme leaves out wp_head()."
+msgstr ""
+
+#: includes/inspect/class-seoward-inspect-rules.php:159
+msgid "Sharing tags incomplete"
+msgstr ""
+
+#. translators: %s: missing tags.
+#: includes/inspect/class-seoward-inspect-rules.php:159
+#, php-format
+msgid "Missing: %s. Shares on Facebook, LinkedIn and chat apps may look bare."
+msgstr ""
+
+#: includes/inspect/class-seoward-inspect-rules.php:167
+msgid "Insecure files on a secure page"
+msgstr ""
+
+#. translators: 1: number of files, 2: addresses.
+#: includes/inspect/class-seoward-inspect-rules.php:167
+#, php-format
+msgid "%1$d file loads over http://, which browsers block or warn about: %2$s"
+msgid_plural "%1$d files load over http://, which browsers block or warn about: %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of links.
+#: includes/inspect/class-seoward-inspect-rules.php:172
+#, php-format
+msgid "%d link to this site uses http://"
+msgid_plural "%d links to this site use http://"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of links.
+#: includes/inspect/class-seoward-inspect-rules.php:172
+msgid "Each one goes through a redirect. Change them to https://."
+msgstr ""
+
+#: includes/inspect/class-seoward-inspect-rules.php:179
+msgid "The page does not say its language"
+msgstr ""
+
+#: includes/inspect/class-seoward-inspect-rules.php:179
+msgid "The theme's <html> tag has no lang attribute (language_attributes())."
+msgstr ""
+
+#: includes/inspect/class-seoward-inspect-rules.php:181
+msgid "The page language is not the site language"
+msgstr ""
+
+#. translators: 1: page language, 2: site language.
+#: includes/inspect/class-seoward-inspect-rules.php:181
+#, php-format
+msgid "The page says \"%1$s\", the site is set to \"%2$s\"."
+msgstr ""
+
+#: admin/assets/breadcrumbs-block.js:17
+msgid "Section"
+msgstr ""
+
+#: admin/assets/breadcrumbs-block.js:19
+msgid "This page"
+msgstr ""
+
+#: admin/assets/breadcrumbs-block.js:29
+msgid "Breadcrumbs"
+msgstr ""
+
+#: admin/assets/breadcrumbs-block.js:39
+msgid "Show the current page at the end"
+msgstr ""
+
+#: admin/assets/breadcrumbs-block.js:47
+msgid "Breadcrumb (sample)"
+msgstr ""
+
+#: admin/assets/editor.js:61
+msgid "May be cut short in search results."
+msgstr ""
+
+#. translators: 1: number of characters, 2: width in pixels, 3: limit in pixels.
+#: admin/assets/editor.js:70
+#, js-format
+msgid "%1$d characters, %2$d of about %3$d px"
+msgstr ""
+
+#. translators: %s: name of another SEO plugin.
+#: admin/assets/editor.js:123
+#, js-format
+msgid "%s is active, so these fields are saved but not printed yet."
+msgstr ""
+
+#: admin/assets/editor.js:132
+msgid "Search result preview"
+msgstr ""
+
+#: admin/assets/editor.js:135
+msgid "No description: search engines will choose text from the page."
+msgstr ""
+
+#: admin/assets/editor.js:136
+msgid "Kept out of search results (noindex)."
+msgstr ""
+
+#: admin/assets/editor.js:165
+msgid "Suggestion added to the field. Edit it or undo before saving."
+msgstr ""
+
+#: admin/assets/editor.js:168
+msgid "No suggestion this time."
+msgstr ""
+
+#: admin/assets/editor.js:182
+msgid "Suggest a title"
+msgstr ""
+
+#: admin/assets/editor.js:182
+msgid "Suggest a description"
+msgstr ""
+
+#: admin/assets/editor.js:200
+msgid "Leave empty to use the template."
+msgstr ""
+
+#: admin/assets/editor.js:249
+msgid "Optional: the phrase this page should be found for. Only used for the checks below."
+msgstr ""
+
+#. translators: 1: date and time, 2: person, 3: previous value.
+#: admin/assets/editor.js:304
+#, js-format
+msgid "%1$s by %2$s. Was: %3$s"
+msgstr ""
+
+#: admin/assets/editor.js:306
+msgid "unknown"
+msgstr ""
+
+#: admin/assets/editor.js:307
+msgid "(empty, the template)"
+msgstr ""
+
+#: admin/assets/editor.js:321
+msgid "Ask search engines not to follow links (nofollow)"
+msgstr ""
+
+#: admin/assets/editor.js:328
+msgid "Search engines show only the title and address. Google also leaves the page out of AI Overviews. Rarely wanted."
+msgstr ""
+
+#: admin/assets/editor.js:339
+msgid "Only when this content is a copy of another page."
+msgstr ""
+
+#: admin/assets/editor.js:347
+msgid "A shorter name for this page in breadcrumb trails. Empty uses the title."
+msgstr ""
+
+#: admin/assets/editor.js:357
+msgid "Used in breadcrumbs and, where the category is part of the address, in the address. Save the page after changing its categories to see them here."
+msgstr ""
+
+#: admin/assets/editor.js:366
+msgid "Rarely needed. Google ignores noarchive, and Bing stops reading it for AI in March 2027. Comma-separated: noarchive, noimageindex, notranslate, max-snippet:50, max-video-preview:10, max-image-preview:standard. Anything else is left out when saving."
+msgstr ""
+
+#. translators: %d: question number.
+#: admin/assets/editor.js:402
+#, js-format
+msgid "Remove question %d"
+msgstr ""
+
+#: admin/assets/editor.js:402
+#: admin/assets/editor.js:610
+msgid "Remove"
+msgstr ""
+
+#: admin/assets/editor.js:405
+msgid "Add a question"
+msgstr ""
+
+#: admin/assets/editor.js:448
+msgid "This is not valid JSON, so it will not be saved. Check for a missing comma or quote."
+msgstr ""
+
+#. translators: %s: schema type, such as Blog post.
+#: admin/assets/editor.js:452
+#, js-format
+msgid "Default for this post type (%s)"
+msgstr ""
+
+#: admin/assets/editor.js:468
+msgid "What is this page?"
+msgstr ""
+
+#: admin/assets/editor.js:472
+msgid "\"Page\" types describe the page itself. \"About\" types describe what the page is about (a product, a service, an event) and add it to the page's structured data."
+msgstr ""
+
+#: admin/assets/editor.js:487
+msgid "Extra structured data added to this page, such as a schema.org object you wrote yourself. It joins the page's graph; leave out @context. A node with the @id of one SEOWard prints (see the preview) adds to that node. Text can use {seo_title}, {seo_description}, {url} and {featured_image}."
+msgstr ""
+
+#: admin/assets/editor.js:497
+msgid "What this page prints"
+msgstr ""
+
+#: admin/assets/editor.js:499
+msgid "Structured data this page prints"
+msgstr ""
+
+#: admin/assets/editor.js:500
+msgid "Schema is turned off on the SEOWard Schema screen."
+msgstr ""
+
+#: admin/assets/editor.js:500
+#: admin/assets/editor.js:521
+msgid "Loading…"
+msgstr ""
+
+#: admin/assets/editor.js:501
+msgid "Edit who runs the site (site-wide schema)"
+msgstr ""
+
+#: admin/assets/editor.js:509
+msgid "this page's share image"
+msgstr ""
+
+#: admin/assets/editor.js:510
+msgid "the Bricks page settings"
+msgstr ""
+
+#: admin/assets/editor.js:511
+msgid "the featured image"
+msgstr ""
+
+#: admin/assets/editor.js:512
+msgid "the default share image (SEOWard Settings)"
+msgstr ""
+
+#: admin/assets/editor.js:513
+msgid "the site logo (small card)"
+msgstr ""
+
+#: admin/assets/editor.js:527
+msgid "Social tags are turned off in SEOWard Settings, so nothing here is printed."
+msgstr ""
+
+#: admin/assets/editor.js:530
+msgid "Share preview"
+msgstr ""
+
+#: admin/assets/editor.js:533
+msgid "No image"
+msgstr ""
+
+#. translators: 1: where the image comes from, 2: width, 3: height.
+#: admin/assets/editor.js:548
+#, js-format
+msgid "Image from %1$s%2$s."
+msgstr ""
+
+#: admin/assets/editor.js:552
+msgid "No usable image: add a featured image, a share image, or a default share image in SEOWard Settings."
+msgstr ""
+
+#: admin/assets/editor.js:555
+msgid "An AVIF or WebP image with no JPEG or PNG copy was skipped: Facebook cannot show it."
+msgstr ""
+
+#: admin/assets/editor.js:573
+msgid "Leave empty to share the search title. Tokens work here too."
+msgstr ""
+
+#: admin/assets/editor.js:583
+msgid "Leave empty to share the search description."
+msgstr ""
+
+#: admin/assets/editor.js:593
+msgid "A JPEG or PNG, ideally 1200 × 630 px. Leave empty to use the featured image."
+msgstr ""
+
+#: admin/assets/editor.js:606
+msgid "Choose image"
+msgstr ""
+
+#: admin/assets/editor.js:616
+msgid "How a shared link looks"
+msgstr ""
+
+#: admin/assets/editor.js:640
+msgid "Hide advanced"
+msgstr ""
+
+#: admin/assets/editor.js:640
+#: admin/assets/editor.js:642
+#: admin/assets/editor.js:681
+msgid "Advanced"
+msgstr ""
+
+#: admin/assets/editor.js:647
+msgid "Sharing: customised"
+msgstr ""
+
+#: admin/assets/editor.js:647
+msgid "Sharing: same as search"
+msgstr ""
+
+#: admin/assets/editor.js:649
+msgid "Edit sharing"
+msgstr ""
+
+#. translators: %s: schema type, such as Blog post.
+#: admin/assets/editor.js:655
+#, js-format
+msgid "Schema: %s"
+msgstr ""
+
+#: admin/assets/editor.js:657
+msgid "Edit schema"
+msgstr ""
+
+#: admin/assets/editor.js:662
+msgid "Open larger view"
+msgstr ""
+
+#: admin/assets/editor.js:665
+msgid "Edit the templates for all pages"
+msgstr ""
+
+#: admin/assets/editor.js:680
+msgid "Search result"
+msgstr ""
+
+#: admin/assets/editor.js:682
+msgid "Social"
+msgstr ""
+
+#: admin/assets/editor.js:687
+msgid "SEOWard: search appearance"
+msgstr ""
+
+#: admin/assets/editor.js:709
+msgid "Changes are saved with the page when you press Save or Update."
+msgstr ""
+
+#: admin/assets/editor.js:710
+msgid "Done"
+msgstr ""

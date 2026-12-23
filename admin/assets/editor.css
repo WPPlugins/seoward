@@ -1,0 +1,91 @@
+/* Seoward block editor panel. Scoped under .seoward-panel. */
+
+.seoward-panel .components-base-control { margin-bottom: 4px; }
+
+.seoward-serp {
+	margin: 4px 0 16px; padding: 12px; border: 1px solid #e5e7eb; border-radius: 8px;
+	background: #fff; font-family: Arial, sans-serif; overflow-wrap: anywhere;
+}
+.seoward-serp-url { font-size: 12px; color: #4d5156; margin-bottom: 4px; }
+/* Google's desktop sizes (20px / 14px Arial, about 600px wide), the same the meters measure. */
+.seoward-serp-title { font-size: 20px; line-height: 1.3; color: #1a0dab; margin-bottom: 4px; }
+.seoward-serp-description { font-size: 14px; line-height: 1.58; color: #4d5156; }
+.seoward-serp-noindex { margin-top: 8px; font-size: 12px; font-weight: 600; color: #b54708; }
+
+.seoward-meter { margin: 0 0 16px; font-size: 12px; color: #556070; }
+.seoward-meter-bar { display: block; height: 4px; border-radius: 2px; background: #eff6ff; overflow: hidden; margin-bottom: 4px; }
+.seoward-meter-bar span { display: block; height: 100%; background: #2563eb; }
+.seoward-meter.is-over .seoward-meter-bar span { background: #b54708; }
+.seoward-meter.is-over .seoward-meter-text { color: #b54708; }
+
+.seoward-advanced-toggle { margin: 4px 0 12px; }
+.seoward-templates-link { margin: 12px 0 0; font-size: 12px; }
+
+/* All-options modal (toolbar button). */
+.seoward-modal .components-modal__content { padding-bottom: 0; }
+.seoward-modal .components-base-control { margin-bottom: 4px; }
+.seoward-modal-body { padding: 20px 0 8px; }
+.seoward-modal-general { display: flex; flex-direction: column; gap: 8px; }
+.seoward-modal-general .seoward-modal-preview { order: -1; }
+.seoward-modal-preview .seoward-serp { box-sizing: content-box; width: 600px; max-width: calc(100% - 26px); margin-top: 0; }
+.seoward-modal-fields { max-width: 626px; }
+/* The narrow sidebars cannot show Google's width: smaller type there, the meters stay exact. */
+.seoward-panel .seoward-serp-title, .seoward-sidebar-body .seoward-serp-title { font-size: 17px; }
+.seoward-panel .seoward-serp-description, .seoward-sidebar-body .seoward-serp-description { font-size: 13px; }
+.seoward-schema-code {
+	max-height: 50vh; overflow: auto; margin: 0 0 12px; padding: 14px; border-radius: 8px;
+	background: #0f172a; color: #e2e8f0; font-size: 12px; line-height: 1.5; white-space: pre;
+}
+.seoward-modal-foot {
+	position: sticky; bottom: 0; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+	margin: 0; padding: 14px 0; border-top: 1px solid #e5e7eb; background: #fff; font-size: 12px; color: #64748b;
+}
+
+/* Seoward sidebar (toolbar button). */
+.seoward-sidebar-body { padding: 16px; }
+.seoward-sidebar-body .components-base-control { margin-bottom: 4px; }
+.seoward-sidebar-heading { margin: 8px 0 12px; font-size: 11px; font-weight: 600; text-transform: uppercase; color: #1e1e1e; }
+
+/* Per-page schema (modal Schema tab). */
+.seoward-schema-tab { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 28px; align-items: start; }
+.seoward-schema-form .components-base-control { margin-bottom: 12px; }
+.seoward-schema-output { position: sticky; top: 0; }
+.seoward-schema-label { margin: 0 0 6px; font-size: 11px; font-weight: 600; text-transform: uppercase; color: #1e1e1e; }
+.seoward-schema-google { margin: 0 0 16px; padding: 8px 12px; border-left: 3px solid #949494; background: #f6f7f7; color: #1e1e1e; }
+.seoward-schema-google.is-shown { border-left-color: #00a32a; }
+.seoward-schema-help { margin: -2px 0 8px; font-size: 12px; color: #757575; }
+.seoward-schema-field { margin-bottom: 16px; }
+.seoward-faq-pair { margin-bottom: 12px; padding: 12px; border: 1px solid #e5e7eb; border-radius: 8px; }
+.seoward-schema-custom textarea { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
+.seoward-schema-custom.has-error .components-base-control__help { color: #b54708; font-weight: 600; }
+.seoward-schema-summary { margin: 12px 0 0; font-size: 12px; color: #1e1e1e; }
+@media (max-width: 782px) {
+	.seoward-schema-tab { grid-template-columns: 1fr; }
+}
+.seoward-modal.components-modal__frame { width: min(1120px, calc(100vw - 48px)); max-width: none; }
+
+/* Share preview (modal Social tab): roughly a Facebook / LinkedIn link card. */
+.seoward-share-card { max-width: 500px; margin: 0 0 8px; border: 1px solid #dadde1; border-radius: 8px; overflow: hidden; background: #f0f2f5; font-family: Helvetica, Arial, sans-serif; }
+.seoward-share-image { display: block; width: 100%; aspect-ratio: 1.91 / 1; object-fit: cover; background: #e4e6eb; }
+.seoward-share-image.is-empty { display: flex; align-items: center; justify-content: center; color: #65676b; font-size: 13px; }
+.seoward-share-text { padding: 10px 12px; overflow-wrap: anywhere; }
+.seoward-share-host { font-size: 12px; color: #65676b; }
+.seoward-share-title { margin: 3px 0 2px; font-size: 16px; font-weight: 600; line-height: 1.3; color: #050505; }
+.seoward-share-description { font-size: 14px; line-height: 1.4; color: #65676b; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.seoward-share-buttons { display: flex; align-items: center; gap: 12px; margin: 4px 0 12px; }
+
+/* Focus keyword checks */
+.seoward-keyword { margin-top: 16px; }
+.seoward-keyword-checks { margin: 6px 0 0; padding: 0; list-style: none; font-size: 12px; line-height: 1.5; }
+.seoward-keyword-checks li { margin: 0 0 2px; }
+.seoward-keyword-checks .is-ok { color: #067647; }
+.seoward-keyword-checks .is-missing { color: #475467; }
+.seoward-suggest { display: flex; align-items: center; gap: 8px; margin: 4px 0 16px; }
+.seoward-suggest-error { font-size: 12px; color: #cc1818; }
+.seoward-history { margin-top: 24px; }
+.seoward-history ul { margin: 0; padding-left: 18px; font-size: 12px; }
+.seoward-history li { margin-bottom: 4px; }
+
+.seoward-modal .components-modal__content :is(input, textarea, select, button):focus { scroll-margin-bottom: 96px; }
+.seoward-schema-label { margin: 0 0 6px; }
+h3.seoward-schema-label { font-size: 11px; font-weight: 600; text-transform: uppercase; color: #1e1e1e; }

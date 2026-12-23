@@ -1,0 +1,365 @@
+/* ==========================================================================
+   Seoward admin: the OmnisWP admin style (shared visual language with Siteward).
+   Tokens mirror Siteward's and Eventward's palette; everything is scoped under .seoward-wrap
+   so nothing leaks into the rest of wp-admin.
+   ========================================================================== */
+
+.seoward-wrap,
+.seoward-chip,
+.seoward-muted,
+.seoward-classic {
+	--sw-blue: #2563eb;
+	--sw-blue-dark: #1e3a8a;
+	--sw-blue-text: #1d4ed8;
+	--sw-blue-tint: #eff6ff;
+	--sw-blue-line: #bfdbfe;
+	--sw-focus: #2563eb; /* 3:1 or more against white and the wp-admin grey. */
+	--sw-ink: #0f172a;
+	--sw-body: #374151;
+	--sw-muted: #556070; /* 5.6:1 on the wp-admin grey, 6.4:1 on white. */
+	--sw-faint: #9ca3af; /* Decoration only: too light for text. */
+	--sw-line: #e5e7eb;
+	--sw-input: #8c8f94; /* 3.2:1: input borders must be visible (WCAG 1.4.11). */
+	--sw-divider: #f1f5f9;
+	--sw-ok: #067647;
+	--sw-ok-bg: #ecfdf3;
+	--sw-ok-line: #abefc6;
+	--sw-warn: #b54708;
+	--sw-warn-bg: #fffaeb;
+	--sw-warn-line: #fedf89;
+	--sw-bad: #b42318;
+	--sw-bad-bg: #fef3f2;
+	--sw-bad-line: #fecdca;
+	--sw-radius: 12px;
+	--sw-radius-sm: 8px;
+	--sw-shadow: 0 1px 2px rgba(16, 24, 40, .06);
+}
+
+.seoward-wrap { margin: 10px 20px 40px 2px; color: #1f2937; max-width: 1100px; }
+.seoward-wrap a { text-decoration: none; }
+
+/* ---- Buttons ------------------------------------------------------------- */
+.seoward-btn {
+	display: inline-flex; align-items: center; gap: 7px;
+	border-radius: var(--sw-radius-sm); padding: 10px 16px;
+	font-size: 14px; font-weight: 600; line-height: 1.2;
+	cursor: pointer; border: 1px solid transparent; text-decoration: none;
+	transition: background .12s ease, color .12s ease;
+}
+.seoward-btn:focus-visible { outline: 2px solid var(--sw-focus); outline-offset: 1px; }
+.seoward-btn-primary { background: var(--sw-blue); color: #fff; border-color: var(--sw-blue); box-shadow: 0 1px 2px rgba(37, 99, 235, .35); }
+.seoward-btn-primary:hover,
+.seoward-btn-primary:focus { background: var(--sw-blue-dark); color: #fff; }
+.seoward-btn-secondary { background: #fff; color: var(--sw-body); border-color: var(--sw-input); }
+.seoward-btn-secondary:hover { background: #f8fafc; color: var(--sw-body); }
+
+/* ---- Masthead ------------------------------------------------------------ */
+.seoward-masthead {
+	background: #fff; border: 1px solid var(--sw-line); border-radius: var(--sw-radius);
+	box-shadow: var(--sw-shadow);
+	padding: 14px 18px; display: flex; align-items: center; gap: 18px;
+	flex-wrap: wrap; margin: 14px 0 20px;
+}
+.seoward-brand { display: flex; align-items: center; gap: 11px; }
+.seoward-logo {
+	width: 40px; height: 40px; border-radius: 11px; flex: none;
+	background: linear-gradient(135deg, #3b7bf6, #1e40af); color: #fff;
+	display: flex; align-items: center; justify-content: center;
+}
+.seoward-brand-text { display: flex; flex-direction: column; line-height: 1.15; }
+.seoward-name { font-size: 19px; font-weight: 800; color: var(--sw-ink); letter-spacing: -.2px; }
+.seoward-tag { font-size: 11px; font-weight: 600; color: var(--sw-muted); text-transform: uppercase; letter-spacing: 1px; }
+.seoward-nav { display: flex; flex-wrap: wrap; gap: 4px; margin-left: 8px; }
+.seoward-nav a { color: var(--sw-muted); border-radius: var(--sw-radius-sm); padding: 9px 15px; font-size: 14px; font-weight: 600; }
+.seoward-nav a:hover { background: #f8fafc; color: var(--sw-blue-text); }
+.seoward-nav a.is-active { background: var(--sw-blue-tint); color: var(--sw-blue-text); }
+.seoward-nav a:focus-visible { outline: 2px solid var(--sw-focus); box-shadow: none; }
+.seoward-masthead-actions { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+
+/* ---- Page head ----------------------------------------------------------- */
+.seoward-page-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; margin-bottom: 16px; gap: 10px; }
+.seoward-page-head h2 { margin: 0; padding: 0; font-size: 23px; font-weight: 800; color: var(--sw-ink); letter-spacing: -.3px; }
+.seoward-page-sub { margin: 4px 0 0; font-size: 13px; color: var(--sw-muted); }
+
+/* ---- Cards + settings sections ------------------------------------------ */
+.seoward-card { background: #fff; border: 1px solid var(--sw-line); border-radius: var(--sw-radius); box-shadow: var(--sw-shadow); }
+.seoward-section { display: grid; grid-template-columns: minmax(200px, 300px) 1fr; gap: 24px; padding: 22px 24px; margin-bottom: 14px; }
+.seoward-section header h3 { margin: 0 0 6px; font-size: 15px; font-weight: 700; color: var(--sw-ink); }
+.seoward-section header p { margin: 0; font-size: 13px; line-height: 1.5; color: var(--sw-muted); }
+.seoward-fields { display: flex; flex-direction: column; gap: 14px; }
+.seoward-fields-inline { flex-direction: row; flex-wrap: wrap; gap: 18px; }
+.seoward-field label { display: block; font-size: 13px; font-weight: 600; color: var(--sw-body); margin-bottom: 6px; }
+
+.seoward-wrap .seoward-field input[type="text"],
+.seoward-wrap .seoward-field select {
+	box-sizing: border-box; height: 38px; margin: 0; padding: 7px 12px;
+	border: 1px solid var(--sw-input); border-radius: var(--sw-radius-sm);
+	font-size: 14px; line-height: 22px; color: #1e1e1e; background-color: #fff; box-shadow: none;
+}
+.seoward-wrap .seoward-field select { padding-right: 30px; }
+.seoward-wrap .seoward-field input[type="text"]:focus,
+.seoward-wrap .seoward-field select:focus { border-color: var(--sw-blue); outline: 2px solid var(--sw-focus); outline-offset: 1px; box-shadow: none; }
+.seoward-wrap .seoward-input-sm { width: 90px; }
+
+.seoward-slug { display: flex; align-items: center; flex-wrap: wrap; gap: 2px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; }
+.seoward-slug-base { color: var(--sw-muted); }
+.seoward-wrap .seoward-slug input[type="text"] { width: 150px; font-family: inherit; font-size: 12px; }
+
+.seoward-check { display: flex; align-items: flex-start; gap: 9px; font-size: 13px; color: var(--sw-body); cursor: pointer; }
+.seoward-check input { margin-top: 2px; }
+
+.seoward-actions { display: flex; justify-content: flex-end; align-items: center; gap: 14px; margin-top: 6px; }
+/* Long forms: the save button stays in reach. */
+.seoward-actions-sticky { position: sticky; bottom: 0; z-index: 5; margin: 6px -2px 0; padding: 12px 2px; background: rgba(240, 240, 241, .92); backdrop-filter: blur(4px); border-top: 1px solid var(--sw-line); }
+.seoward-actions-sticky .seoward-hint { margin: 0; }
+
+/* Single-column card: the header above the content (wide tables). */
+.seoward-section.seoward-section-stack { grid-template-columns: 1fr; gap: 14px; }
+.seoward-section-stack header p { max-width: 720px; }
+
+/* Example search result under a template. */
+.seoward-snippet { display: flex; flex-direction: column; gap: 2px; max-width: 640px; box-sizing: border-box; padding: 12px 14px; border: 1px dashed var(--sw-input); border-radius: var(--sw-radius-sm); background: #fcfcfd; font-family: Arial, sans-serif; }
+.seoward-snippet-label { margin-bottom: 4px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .5px; color: var(--sw-muted); }
+.seoward-snippet-url { font-size: 12px; color: #4d5156; overflow-wrap: anywhere; }
+.seoward-snippet-title { font-size: 18px; line-height: 1.3; color: #1a0dab; overflow-wrap: anywhere; }
+.seoward-snippet-desc { font-size: 13px; line-height: 1.5; color: #4d5156; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+
+/* ---- Alerts -------------------------------------------------------------- */
+.seoward-alert { display: flex; align-items: center; gap: 10px; padding: 11px 14px; border-radius: 10px; border: 1px solid; font-size: 13px; font-weight: 600; margin: 0 0 16px; }
+.seoward-alert-icon { width: 20px; height: 20px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; color: #fff; flex: none; }
+.seoward-alert.success { background: var(--sw-ok-bg); border-color: var(--sw-ok-line); color: var(--sw-ok); }
+.seoward-alert.success .seoward-alert-icon { background: #16a34a; }
+.seoward-alert.error { background: var(--sw-bad-bg); border-color: var(--sw-bad-line); color: var(--sw-bad); }
+.seoward-alert.error .seoward-alert-icon { background: #dc2626; }
+.seoward-alert.warning { background: var(--sw-warn-bg); border-color: var(--sw-warn-line); color: var(--sw-warn); }
+.seoward-alert.warning .seoward-alert-icon { background: #f59e0b; }
+
+/* ---- Shared bits ported from Eventward ------------------------------------ */
+.seoward-hint { margin: 6px 0 0; font-size: 12px; color: var(--sw-muted); }
+.seoward-wrap .seoward-field input.seoward-input-wide { width: 100%; max-width: 640px; }
+.seoward-status-line { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 0; font-size: 14px; }
+.seoward-pill { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 20px; border: 1px solid #e4e7ec; background: #f2f4f7; color: #475467; }
+.seoward-pill::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #98a2b3; }
+.seoward-pill.up { border-color: var(--sw-ok-line); background: var(--sw-ok-bg); color: var(--sw-ok); }
+.seoward-pill.up::before { background: #16a34a; }
+.seoward-pill.warn { border-color: var(--sw-warn-line); background: var(--sw-warn-bg); color: var(--sw-warn); }
+.seoward-pill.warn::before { background: #f59e0b; }
+.seoward-segment { display: inline-flex; flex-wrap: wrap; padding: 3px; border: 1px solid var(--sw-input); border-radius: 10px; background: #fff; margin: 0; }
+.seoward-segment label { position: relative; }
+.seoward-segment input { position: absolute; opacity: 0; }
+.seoward-segment span { display: block; min-width: 18px; text-align: center; padding: 7px 14px; border-radius: 7px; font-size: 15px; font-weight: 700; cursor: pointer; color: var(--sw-muted); }
+.seoward-segment input:checked + span { background: var(--sw-blue-tint); color: var(--sw-blue-text); box-shadow: inset 0 0 0 2px var(--sw-blue); font-weight: 700; }
+.seoward-segment input:focus-visible + span { outline: 2px solid var(--sw-focus); }
+
+/* ---- Titles and meta ------------------------------------------------------- */
+.seoward-template { margin: 0; padding: 0 0 16px; border: 0; border-bottom: 1px solid var(--sw-divider); display: grid; gap: 10px; }
+.seoward-template:last-child { border-bottom: 0; padding-bottom: 0; }
+.seoward-template legend { padding: 0; margin-bottom: 8px; font-size: 14px; font-weight: 700; color: var(--sw-ink); }
+.seoward-template .seoward-field label { font-weight: 500; color: var(--sw-muted); margin-bottom: 4px; }
+.seoward-tokens { padding: 14px 20px; margin-bottom: 14px; }
+.seoward-tokens summary { cursor: pointer; font-weight: 700; color: var(--sw-ink); }
+.seoward-token-table { margin-top: 12px; border-collapse: collapse; font-size: 13px; }
+.seoward-token-table td { padding: 5px 16px 5px 0; border-top: 1px solid var(--sw-divider); color: var(--sw-body); vertical-align: top; }
+.seoward-token-table code { user-select: all; background: #f8fafc; border: 1px solid var(--sw-line); border-radius: 6px; padding: 2px 6px; font-size: 12px; }
+
+/* ---- Schema ---------------------------------------------------------------- */
+.seoward-wrap .seoward-field input[type="url"],
+.seoward-wrap .seoward-field input[type="email"],
+.seoward-wrap .seoward-field input[type="tel"],
+.seoward-wrap .seoward-field textarea {
+	box-sizing: border-box; width: 100%; max-width: 640px; margin: 0; padding: 7px 12px;
+	border: 1px solid var(--sw-input); border-radius: var(--sw-radius-sm);
+	font-size: 14px; color: #1e1e1e; background-color: #fff; box-shadow: none;
+}
+.seoward-wrap .seoward-field input:not([type="text"]):not([type="checkbox"]):not([type="radio"]) { height: 38px; }
+.seoward-wrap .seoward-field input[type="url"],
+.seoward-wrap .seoward-field input[type="email"],
+.seoward-wrap .seoward-field input[type="tel"] { line-height: 22px; }
+.seoward-wrap .seoward-field input:focus,
+.seoward-wrap .seoward-field textarea:focus { border-color: var(--sw-blue); outline: 2px solid var(--sw-focus); outline-offset: 1px; box-shadow: none; }
+.seoward-segment-words { align-self: flex-start; }
+.seoward-segment-words span { font-size: 13px; padding: 7px 16px; }
+.seoward-address { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; max-width: 640px; }
+.seoward-address .seoward-field:first-child { grid-column: 1 / -1; }
+@supports selector(:has(a)) { /* Without :has(), every field stays visible. */
+.seoward-schema .seoward-only-local,
+.seoward-schema .seoward-not-person { display: none; }
+}
+.seoward-schema:has(input[value="LocalBusiness"]:checked) .seoward-only-local { display: block; }
+.seoward-schema:has(input[value="LocalBusiness"]:checked) .seoward-address,
+.seoward-schema:has(input[value="Organization"]:checked) .seoward-address { display: grid; }
+.seoward-schema:has(input[value="LocalBusiness"]:checked) div.seoward-not-person:not(.seoward-address),
+.seoward-schema:has(input[value="Organization"]:checked) div.seoward-not-person:not(.seoward-address) { display: block; }
+@supports selector(:has(a)) { /* Without :has(), every field stays visible. */
+.seoward-schema .seoward-only-org { display: none; }
+}
+.seoward-schema:has(input[value="Organization"]:checked) .seoward-only-org { display: block; }
+.seoward-schema .seoward-field-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; max-width: 640px; }
+@media (max-width: 782px) { .seoward-schema .seoward-field-pair { grid-template-columns: 1fr; } }
+
+/* ---- Classic editor box and term screen (no .seoward-wrap there) ---------- */
+.seoward-classic label { display: block; font-weight: 600; margin-bottom: 4px; }
+.seoward-classic .description { display: block; margin-top: 4px; }
+.seoward-classic .seoward-schema-google { margin: 0 0 12px; padding: 6px 10px; border-left: 3px solid #949494; background: #f6f7f7; }
+.seoward-classic .seoward-classic-check { display: flex; align-items: center; gap: 6px; font-weight: 400; margin-top: 8px; }
+.seoward-classic .seoward-classic-heading { margin: 20px 0 8px; padding-top: 12px; border-top: 1px solid #e2e8f0; font-size: 13px; }
+
+/* ---- Import screen ---------------------------------------------------------- */
+.seoward-import-sources { display: flex; flex-wrap: wrap; gap: 12px; }
+.seoward-import-source { display: flex; flex-direction: column; gap: 4px; min-width: 220px; padding: 12px 14px; border: 1px solid #e2e8f0; border-radius: 10px; color: inherit; text-decoration: none; }
+.seoward-import-source.is-active { border-color: #2563eb; box-shadow: 0 0 0 1px #2563eb; }
+.seoward-import-source .seoward-pill { align-self: flex-start; }
+.seoward-actions-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 4px; }
+.seoward-import-status { font-weight: 600; }
+.seoward-import-log ul { margin: 6px 0 12px 18px; list-style: disc; }
+.seoward-import-log .is-warning { color: #b54708; }
+.seoward-import-summary { font-weight: 600; }
+.seoward-import-table { margin: 0 0 8px; border-radius: var(--sw-radius-sm); }
+.seoward-import-table th, .seoward-import-table td { vertical-align: top; padding: 10px; }
+.seoward-import-table thead th { font-weight: 600; }
+.seoward-import-table td:nth-child(2) { width: 22%; }
+.seoward-import-table code { font-size: 12px; }
+.seoward-import-table code { white-space: pre-wrap; overflow-wrap: anywhere; background: none; padding: 0; }
+.seoward-import-group th { font-weight: 600; background: #f8fafc; }
+
+/* ---- Bulk editor ------------------------------------------------------------ */
+.seoward-wrap.seoward-wrap-wide { max-width: 1600px; }
+.seoward-pill.bad { border-color: var(--sw-bad-line); background: var(--sw-bad-bg); color: var(--sw-bad); }
+.seoward-pill.bad::before { background: #dc2626; }
+.seoward-bulk-filters { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px; padding: 14px 18px; margin-bottom: 12px; }
+.seoward-bulk-filters .seoward-field label { margin-bottom: 4px; }
+.seoward-bulk-filters .seoward-check { align-self: center; margin-top: 18px; }
+.seoward-bulk-summary { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 12px; }
+.seoward-bulk-summary .seoward-chip { display: inline-flex; gap: 6px; align-items: center; padding: 4px 11px; border: 1px solid var(--sw-line); border-radius: 20px; background: #fff; color: var(--sw-muted); font-size: 12px; font-weight: 600; }
+.seoward-bulk-summary .seoward-chip.has-count { color: var(--sw-warn); border-color: var(--sw-warn-line); background: var(--sw-warn-bg); }
+.seoward-bulk-summary .seoward-chip.is-active { box-shadow: 0 0 0 2px var(--sw-blue); }
+.seoward-bulk-summary .seoward-chip:focus-visible { outline: 2px solid var(--sw-focus); box-shadow: none; }
+.seoward-bulk-table { border-radius: var(--sw-radius-sm); }
+.seoward-bulk-table td { vertical-align: top; padding: 12px 10px; }
+.seoward-bulk-table th.seoward-bulk-page,
+.seoward-bulk-table td.seoward-bulk-page { width: 20%; }
+.seoward-bulk-page strong { display: block; margin-bottom: 3px; overflow-wrap: anywhere; }
+.seoward-bulk-page .seoward-muted { display: block; font-size: 12px; color: var(--sw-muted); }
+.seoward-bulk-page .seoward-pill { margin-top: 6px; }
+.seoward-bulk-view { display: inline-flex; align-items: center; min-height: 24px; margin-top: 6px; font-size: 12px; }
+.seoward-bulk-field { width: 40%; }
+.seoward-bulk-field input,
+.seoward-bulk-field textarea { border-radius: var(--sw-radius-sm); }
+.seoward-bulk-field.is-changed input,
+.seoward-bulk-field.is-changed textarea { border-color: var(--sw-blue); box-shadow: 0 0 0 1px var(--sw-blue); }
+.seoward-bulk-prints { display: flex; gap: 8px; align-items: baseline; margin: 6px 0 0; font-size: 12px; color: var(--sw-muted); }
+.seoward-bulk-count { flex: none; min-width: 26px; padding: 1px 6px; border-radius: 6px; background: var(--sw-ok-bg); color: var(--sw-ok); font-weight: 700; text-align: center; }
+.seoward-bulk-count.is-over { background: var(--sw-warn-bg); color: var(--sw-warn); }
+.seoward-bulk-text { overflow-wrap: anywhere; }
+.seoward-bulk-text.is-stale { text-decoration: line-through; }
+.seoward-bulk-changed { flex: none; color: var(--sw-blue-text); font-weight: 600; }
+.seoward-bulk-flags { display: flex; flex-wrap: wrap; gap: 4px; margin: 6px 0 0; }
+.seoward-bulk-flags:empty { display: none; }
+.seoward-bulk-footer { position: sticky; bottom: 0; z-index: 2; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 0; background: #f0f0f1; }
+.seoward-bulk-pages { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+@media (max-width: 782px) {
+	.seoward-bulk-table thead { display: none; }
+	.seoward-bulk-table tr, .seoward-bulk-table td { display: block; width: auto !important; }
+}
+
+/* ---- SEO column and Quick Edit on core lists (no .seoward-wrap there) ------- */
+.fixed .column-seoward { width: 26%; }
+.column-seoward .seoward-col-title { display: block; font-weight: 600; overflow-wrap: anywhere; }
+.column-seoward .seoward-col-desc { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; color: #50575e; margin-top: 2px; }
+.column-seoward .seoward-col-flags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+.column-seoward .seoward-col-flag { font-size: 11px; font-weight: 600; padding: 1px 7px; border-radius: 10px; background: #fffaeb; color: #b54708; border: 1px solid #fedf89; }
+.column-seoward .seoward-col-flag.is-bad { background: #fef3f2; color: #b42318; border-color: #fecdca; }
+.column-seoward .seoward-col-flag.is-info { background: #f2f4f7; color: #475467; border-color: #e4e7ec; }
+.inline-edit-row fieldset.seoward-quick { clear: both; width: 100%; }
+.inline-edit-row fieldset.seoward-quick textarea { height: 4em; }
+.seoward-import-table td:nth-child(3),
+.seoward-import-table td:nth-child(4) { width: 37%; }
+.seoward-bulk-count.is-zero { background: var(--sw-divider); color: var(--sw-muted); }
+
+/* Staging banner and bulk test links */
+.seoward-staging { align-items: flex-start; font-weight: 400; line-height: 1.5; }
+.seoward-staging strong { display: block; font-weight: 700; }
+.seoward-bulk-links { display: flex; flex-wrap: wrap; gap: 4px 12px; }
+.seoward-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; }
+.seoward-classic .seoward-keyword-checks { margin: -6px 0 12px; padding: 0; list-style: none; font-size: 12px; }
+.seoward-classic .seoward-keyword-checks .is-ok { color: #067647; }
+.seoward-classic .seoward-keyword-checks .is-missing { color: #475467; }
+
+/* ---- Redirects ------------------------------------------------------------ */
+.seoward-tabs-nav { display: flex; gap: 4px; margin: 0 0 16px; border-bottom: 1px solid var(--sw-line); }
+.seoward-tabs-nav a { padding: 9px 14px; font-weight: 600; color: var(--sw-muted); text-decoration: none; border-bottom: 2px solid transparent; margin-bottom: -1px; }
+.seoward-tabs-nav a.is-active { color: var(--sw-blue-text); border-bottom-color: currentColor; }
+.seoward-count { display: inline-block; min-width: 20px; padding: 0 6px; border-radius: 10px; background: #f2f4f7; font-size: 12px; text-align: center; }
+.seoward-redirect-grid { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1.3fr) minmax(0, 2fr); gap: 14px; }
+.seoward-redirect-form:has(select option[value="410"]:checked) .seoward-redirect-target,
+.seoward-redirect-form:has(select option[value="451"]:checked) .seoward-redirect-target { display: none; }
+.seoward-redirect-table td, .seoward-redirect-table th { vertical-align: top; }
+.seoward-redirect-table td code { word-break: break-all; }
+.seoward-redirect-table .seoward-muted { display: block; font-size: 12px; }
+.seoward-redirect-table tr.is-off td { background: #f6f7f7; }
+@media (max-width: 782px) { .seoward-redirect-grid { grid-template-columns: 1fr; } }
+.seoward-bulk-table th.seoward-bulk-keyword,
+.seoward-bulk-table td.seoward-bulk-keyword { width: 16%; }
+
+/* Image alt */
+.seoward-alt-table th.seoward-alt-thumb,
+.seoward-alt-table td.seoward-alt-thumb { width: 80px; }
+.seoward-alt-thumb img { display: block; width: 72px; height: 72px; object-fit: cover; border-radius: var(--sw-radius-sm); background: var(--sw-divider); }
+.seoward-alt-table th.seoward-alt-decorative,
+.seoward-alt-table td.seoward-alt-decorative { width: 90px; text-align: center; }
+.seoward-alt-decorative .seoward-check { justify-content: center; }
+.seoward-alt-table .seoward-bulk-field { width: auto; }
+.seoward-alt-table input:disabled { background: var(--sw-divider); }
+.seoward-alt-table .button-link { text-align: left; }
+
+/* Site checks */
+.seoward-checks { margin: 0; padding: 0 24px 16px; list-style: none; }
+.seoward-check-item { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 12px 0; border-top: 1px solid var(--sw-line, #e2e8f0); }
+.seoward-check-item:first-child { border-top: 0; }
+.seoward-check-item strong { flex: 1 1 auto; color: var(--sw-ink, #0f172a); }
+.seoward-check-item .seoward-hint { flex-basis: 100%; margin: 0; }
+@supports selector(:has(a)) { /* Without :has(), every field stays visible. */
+.seoward-schema .seoward-not-person-section { display: none; }
+}
+.seoward-schema:has(input[value="LocalBusiness"]:checked) .seoward-not-person-section,
+.seoward-schema:has(input[value="Organization"]:checked) .seoward-not-person-section { display: block; }
+
+/* ---- Accessibility (WCAG 2.2 AA) ----------------------------------------- */
+/* Links inside text are underlined, never told apart by colour alone. */
+.seoward-wrap p a, .seoward-hint a, .seoward-alert a, .seoward-check a, .seoward-check-item a, .seoward-classic a { text-decoration: underline; }
+/* A focused field never hides under a sticky bar. */
+.seoward-wrap :is(input, textarea, select, button, a):focus { scroll-margin-bottom: 96px; }
+.seoward-import-source:focus-visible { outline: 2px solid var(--sw-focus); outline-offset: 2px; }
+.seoward-wrap .button-link { display: inline-flex; align-items: center; min-height: 24px; }
+.seoward-wrap fieldset.seoward-group { margin: 0; padding: 0; border: 0; min-width: 0; }
+.seoward-count-over { font-weight: 700; }
+.seoward-check-link { margin: -6px 0 4px 26px; }
+.seoward-wrap [aria-disabled="true"] { opacity: .75; cursor: progress; }
+/* Over the limit: said in words, not only in colour. */
+.seoward-bulk-count.is-over::after { content: " " attr(data-over-label); }
+#seoward-ai-crawlers .seoward-check { margin-top: 14px; }
+#seoward-ai-crawlers .seoward-check:first-of-type { margin-top: 0; }
+#seoward-ai-crawlers .seoward-hint { margin: 4px 0 0 26px; }
+/* Schema templates: one block per template. */
+.seoward-wrap fieldset.seoward-template { display: grid; gap: 14px; padding-top: 16px; border-top: 1px solid var(--sw-divider); }
+.seoward-wrap fieldset.seoward-template:first-of-type { padding-top: 0; border-top: 0; }
+.seoward-wrap fieldset.seoward-template legend { padding: 0; font-weight: 600; color: var(--sw-ink); }
+.seoward-wrap fieldset.seoward-template textarea.code { font-family: Consolas, Monaco, monospace; font-size: 12px; line-height: 1.5; }
+
+/* AI agents and the page inspector. */
+.seoward-facts { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.seoward-facts li { display: grid; grid-template-columns: minmax(140px, 200px) 1fr; gap: 12px; font-size: 13px; color: var(--sw-body); }
+.seoward-facts code { overflow-wrap: anywhere; }
+.seoward-steps { margin: 0 0 0 18px; font-size: 13px; color: var(--sw-body); }
+.seoward-steps li { margin-bottom: 4px; }
+.seoward-wrap fieldset.seoward-group legend { padding: 0; margin-bottom: 8px; font-weight: 600; font-size: 13px; color: var(--sw-ink); }
+.seoward-wrap fieldset.seoward-group legend.screen-reader-text { margin: -1px; }
+.seoward-log-table td, .seoward-inspect-facts td, .seoward-inspect-facts th { font-size: 12px; overflow-wrap: anywhere; vertical-align: top; }
+.seoward-inspect-facts { margin-top: 12px; border-radius: var(--sw-radius-sm); }
+.seoward-inspect-facts caption { text-align: left; font-weight: 600; padding: 0 0 6px; }
+.seoward-inspect-facts th { width: 180px; font-weight: 600; }
+.seoward-inspect-result h4 { margin: 12px 0 4px; }
+.seoward-inspect-result .seoward-checks { padding: 0; }
+.seoward-inspect-status { font-weight: 600; min-height: 1.4em; }
+.seoward-btn.is-busy { opacity: .6; cursor: progress; }
+@media (max-width: 782px) { .seoward-facts li { grid-template-columns: 1fr; gap: 2px; } }
